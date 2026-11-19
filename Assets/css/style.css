@@ -59,71 +59,16 @@ h1, h2, h3, h4, h5, h6, .school-title, .section-heading, .navbar-brand, .faculty
     color: var(--accent-gold);
 }
 
-/* 2. Main Header & Brand (Version 1: Default Header - Normal Flow at Top) */
+/* 2. Main Header & Brand (Sticky School Name Row) */
 .header-brand-section {
     background-color: #ffffff;
-    padding: 14px 0;
+    padding: 12px 0;
     border-bottom: 1px solid var(--border-color);
-    position: relative;
-    z-index: 10;
-}
-
-/* Version 2: Compact Fixed Header (Shows on Scroll - matching chetansmartcampus.org) */
-.compact-fixed-header {
-    position: fixed;
-    top: -100px; /* Initially hidden above viewport */
-    left: 0;
-    right: 0;
-    z-index: 9999;
-    background: linear-gradient(135deg, #0b2545 0%, #0f172a 100%);
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
-    border-bottom: 2px solid var(--accent-mint);
-    transition: top 0.35s cubic-bezier(0.16, 1, 0.3, 1);
-    padding: 6px 0;
-}
-
-.compact-fixed-header.header-visible {
+    position: -webkit-sticky;
+    position: sticky;
     top: 0;
-}
-
-.compact-logo-img {
-    border: 2px solid #00adef;
-    transition: transform 0.3s ease;
-}
-
-.compact-logo-img:hover {
-    transform: scale(1.08) rotate(3deg);
-}
-
-.compact-school-name {
-    font-family: 'Fredoka', var(--font-heading), sans-serif;
-    color: #ffffff !important;
-    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
-}
-
-/* CBSE Tags inside Default School Header */
-.cbse-affil-tag {
-    background: #eff6ff;
-    color: #1e40af;
-    border: 1px solid #bfdbfe;
-    border-radius: 6px;
-    font-size: 0.8rem;
-    font-weight: 700;
-    padding: 3px 10px;
-    display: inline-flex;
-    align-items: center;
-}
-
-.cbse-code-tag {
-    background: #f8fafc;
-    color: #475569;
-    border: 1px solid #e2e8f0;
-    border-radius: 6px;
-    font-size: 0.8rem;
-    font-weight: 600;
-    padding: 3px 8px;
-    display: inline-flex;
-    align-items: center;
+    z-index: 1040;
+    box-shadow: 0 4px 18px rgba(15, 23, 42, 0.08);
 }
 
 .school-logo-img {
@@ -194,7 +139,7 @@ h1, h2, h3, h4, h5, h6, .school-title, .section-heading, .navbar-brand, .faculty
     white-space: nowrap;
 }
 
-/* 3. Main Navigation Bar */
+/* 3. Main Navigation Bar (Non-Sticky, Relative Position) */
 .main-navbar {
     background-color: #0f172a;
     padding: 0;
@@ -209,80 +154,40 @@ h1, h2, h3, h4, h5, h6, .school-title, .section-heading, .navbar-brand, .faculty
     color: #e2e8f0 !important;
     font-weight: 700;
     font-size: 0.92rem;
-    padding: 14px 14px !important;
+    padding: 15px 14px !important;
     text-transform: uppercase;
     letter-spacing: 0.04em;
     transition: var(--transition);
     position: relative;
-    border-radius: 8px;
+    border-radius: 6px;
 }
 
-.main-navbar .nav-link:hover {
+.main-navbar .nav-link:hover,
+.main-navbar .nav-link.active {
     background-color: rgba(255, 255, 255, 0.08);
     color: var(--accent-gold) !important;
 }
 
-/* Active Nav Link: Modern Subtle Glow Pill & Warm Gold Indicator */
-.main-navbar .nav-link.active {
-    background: linear-gradient(135deg, rgba(255, 107, 107, 0.22), rgba(245, 158, 11, 0.22)) !important;
-    color: #ffd166 !important;
-    box-shadow: inset 0 -3px 0 0 #ff6b6b;
-    border-radius: 8px 8px 0 0;
-}
-
 .main-navbar .dropdown-menu {
     border: 1px solid rgba(15, 23, 42, 0.08);
-    border-radius: 14px;
+    border-radius: 16px;
     box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
-    padding: 8px;
+    padding: 10px 0;
     border-top: 3px solid var(--secondary-color);
 }
 
 .main-navbar .dropdown-item {
     font-size: 0.92rem;
     font-weight: 600;
-    padding: 9px 16px;
+    padding: 9px 20px;
     color: #334155;
-    border-radius: 6px;
-    transition: all 0.2s ease;
+    transition: var(--transition);
 }
 
 .main-navbar .dropdown-item:hover {
-    background-color: #f8fafc;
+    background-color: #f1f5f9;
     color: var(--secondary-color);
-    padding-left: 20px;
-}
-
-/* Active Dropdown Item: Elegant Warm Amber Theme (Fixes Dark Blue #0d6efd) */
-.main-navbar .dropdown-item.active,
-.dropdown-item.active {
-    background: linear-gradient(90deg, #fff3e0 0%, #ffffff 100%) !important;
-    color: #b45309 !important;
-    font-weight: 700 !important;
-    border-left: 4px solid #f59e0b !important;
-    border-radius: 6px !important;
-    padding-left: 18px !important;
-    box-shadow: 0 2px 6px rgba(245, 158, 11, 0.12) !important;
-}
-
-.main-navbar .dropdown-item.active i,
-.dropdown-item.active i {
-    color: #f59e0b !important;
-}
-
-/* Sidebar "In This Section" Active State (Fixes Dark Blue #0d6efd in inner pages) */
-.list-group-item.active {
-    background: linear-gradient(135deg, #0b2545 0%, #173863 100%) !important;
-    border-color: #0b2545 !important;
-    color: #ffffff !important;
-    border-left: 5px solid #ff6b6b !important;
-    font-weight: 700 !important;
-    box-shadow: 0 4px 12px rgba(11, 37, 69, 0.15) !important;
-    border-radius: 8px !important;
-}
-
-.list-group-item.active i {
-    color: #ffd166 !important;
+    padding-left: 24px;
 }
 
 /* 4. Live News & Announcement Ticker (Right to Left Scrolling) */

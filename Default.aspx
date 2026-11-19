@@ -15,9 +15,7 @@
 
         /* ---------------- Playful Creative Hero ---------------- */
         .c3-hero {
-            background: radial-gradient(circle at 90% 10%, rgba(255, 209, 102, 0.2) 0%, transparent 40%),
-                        radial-gradient(circle at 10% 80%, rgba(6, 214, 160, 0.15) 0%, transparent 40%),
-                        linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0d9488 100%);
+            background: radial-gradient(circle at 90% 10%, rgba(255, 209, 102, 0.2) 0%, transparent 40%), radial-gradient(circle at 10% 80%, rgba(6, 214, 160, 0.15) 0%, transparent 40%), linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0d9488 100%);
             color: #ffffff;
             padding: 85px 0 115px;
             position: relative;
@@ -36,10 +34,25 @@
             transition: transform 0.3s ease;
         }
 
-        .c3-sticker-coral { background: var(--c3-coral); color: #ffffff; }
-        .c3-sticker-mint { background: var(--c3-mint); color: #0f172a; }
-        .c3-sticker-yellow { background: var(--c3-yellow); color: #0f172a; }
-        .c3-sticker-purple { background: var(--c3-purple); color: #ffffff; }
+        .c3-sticker-coral {
+            background: var(--c3-coral);
+            color: #ffffff;
+        }
+
+        .c3-sticker-mint {
+            background: var(--c3-mint);
+            color: #0f172a;
+        }
+
+        .c3-sticker-yellow {
+            background: var(--c3-yellow);
+            color: #0f172a;
+        }
+
+        .c3-sticker-purple {
+            background: var(--c3-purple);
+            color: #ffffff;
+        }
 
         .c3-hero-title {
             font-size: 3.6rem;
@@ -50,7 +63,9 @@
         }
 
         @media (max-width: 991px) {
-            .c3-hero-title { font-size: 2.5rem; }
+            .c3-hero-title {
+                font-size: 2.5rem;
+            }
         }
 
         .c3-btn-bounce {
@@ -68,10 +83,10 @@
             gap: 10px;
         }
 
-        .c3-btn-bounce:hover {
-            transform: translateY(-4px) scale(1.03);
-            box-shadow: 0 15px 35px rgba(255, 107, 107, 0.6);
-        }
+            .c3-btn-bounce:hover {
+                transform: translateY(-4px) scale(1.03);
+                box-shadow: 0 15px 35px rgba(255, 107, 107, 0.6);
+            }
 
         .c3-btn-outline {
             background: rgba(255, 255, 255, 0.1);
@@ -87,11 +102,11 @@
             gap: 10px;
         }
 
-        .c3-btn-outline:hover {
-            background: rgba(255, 255, 255, 0.25);
-            border-color: #ffffff;
-            transform: translateY(-3px);
-        }
+            .c3-btn-outline:hover {
+                background: rgba(255, 255, 255, 0.25);
+                border-color: #ffffff;
+                transform: translateY(-3px);
+            }
 
         /* Circular Hero Image Showcase */
         .c3-circle-frame {
@@ -105,16 +120,16 @@
             position: relative;
         }
 
-        .c3-circle-frame img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            transition: transform 0.6s ease;
-        }
+            .c3-circle-frame img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                transition: transform 0.6s ease;
+            }
 
-        .c3-circle-frame:hover img {
-            transform: scale(1.08);
-        }
+            .c3-circle-frame:hover img {
+                transform: scale(1.08);
+            }
 
         .c3-float-tag {
             position: absolute;
@@ -131,12 +146,25 @@
         }
 
         @keyframes c3Float {
-            0%, 100% { transform: translateY(0); }
-            50% { transform: translateY(-10px); }
+            0%, 100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
         }
 
-        .c3-tag-top { top: 15px; left: -10px; }
-        .c3-tag-bottom { bottom: 20px; right: -15px; animation-delay: 2s; }
+        .c3-tag-top {
+            top: 15px;
+            left: -10px;
+        }
+
+        .c3-tag-bottom {
+            bottom: 20px;
+            right: -15px;
+            animation-delay: 2s;
+        }
 
         /* ---------------- Day in the Life Step Cards ---------------- */
         .c3-step-card {
@@ -151,10 +179,10 @@
             height: 100%;
         }
 
-        .c3-step-card:hover {
-            transform: translateY(-8px);
-            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
-        }
+            .c3-step-card:hover {
+                transform: translateY(-8px);
+                box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            }
 
         .c3-time-badge {
             font-weight: 800;
@@ -176,10 +204,10 @@
             transition: transform 0.3s ease;
         }
 
-        .c3-love-bubble:hover {
-            transform: translateY(-6px);
-            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
-        }
+            .c3-love-bubble:hover {
+                transform: translateY(-6px);
+                box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            }
 
         /* ---------------- Pinboard Circulars ---------------- */
         .c3-pin-card {
@@ -192,10 +220,10 @@
             height: 100%;
         }
 
-        .c3-pin-card:hover {
-            transform: translateY(-6px);
-            box-shadow: 0 18px 35px rgba(0, 0, 0, 0.1);
-        }
+            .c3-pin-card:hover {
+                transform: translateY(-6px);
+                box-shadow: 0 18px 35px rgba(0, 0, 0, 0.1);
+            }
     </style>
 </asp:Content>
 
@@ -208,22 +236,22 @@
                 <div class="col-lg-7" data-aos="fade-right">
                     <div class="d-flex flex-wrap gap-2 mb-3">
                         <span class="c3-sticker c3-sticker-yellow">
-                            <i class="bi bi-mortarboard-fill"></i> CBSE AFFILIATED: 831020
+                            <i class="bi bi-mortarboard-fill"></i>CBSE AFFILIATED: 831020
                         </span>
                         <span class="c3-sticker c3-sticker-mint">
-                            <i class="bi bi-heart-fill"></i> HOLISTIC CHILD CARE
+                            <i class="bi bi-heart-fill"></i>HOLISTIC CHILD CARE
                         </span>
                         <span class="c3-sticker c3-sticker-coral">
-                            <i class="bi bi-star-fill"></i> 100% BOARD RESULTS
+                            <i class="bi bi-star-fill"></i>100% BOARD RESULTS
                         </span>
                     </div>
 
-                    <h1 class="c3-hero-title c3-font-heading">
-                        Where Joyful Curiosity Meets CBSE Scholastic Brilliance!
+                    <h1 class="c3-hero-title c3-font-heading">Where Joyful Curiosity Meets CBSE Scholastic Brilliance!
                     </h1>
                     <p class="lead text-light opacity-90 mb-4" style="font-size: 1.15rem; line-height: 1.75; max-width: 620px;">
                         At Chetan Public School, Akshay Nagar, Hubballi, we nurture curious thinkers, creative artists, and resilient sports champions. 
                         From play-based Kreedo pre-primary to 100% CBSE board distinctions, every child blossoms with confidence.
+                   
                     </p>
 
                     <!-- Cheerful Action Buttons -->
@@ -241,13 +269,16 @@
                     <!-- Micro Feature Tags -->
                     <div class="d-flex flex-wrap gap-3">
                         <div class="d-flex align-items-center gap-2 small text-light opacity-90">
-                            <i class="bi bi-check-circle-fill" style="color: var(--c3-yellow);"></i> 100% ClassEdge Tech
+                            <i class="bi bi-check-circle-fill" style="color: var(--c3-yellow);"></i>100% ClassEdge Tech
+                       
                         </div>
                         <div class="d-flex align-items-center gap-2 small text-light opacity-90">
-                            <i class="bi bi-check-circle-fill" style="color: var(--c3-mint);"></i> Taekwondo & Skating
+                            <i class="bi bi-check-circle-fill" style="color: var(--c3-mint);"></i>Taekwondo & Skating
+                       
                         </div>
                         <div class="d-flex align-items-center gap-2 small text-light opacity-90">
-                            <i class="bi bi-check-circle-fill" style="color: var(--c3-coral);"></i> Safe GPS Bus Fleet
+                            <i class="bi bi-check-circle-fill" style="color: var(--c3-coral);"></i>Safe GPS Bus Fleet
+                       
                         </div>
                     </div>
                 </div>
@@ -262,8 +293,8 @@
 
                     <!-- Circular Frame -->
                     <div class="c3-circle-frame">
-                        <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=800&q=80" 
-                             alt="Joyful Learning at Chetan Public School" />
+                        <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=800&q=80"
+                            alt="Joyful Learning at Chetan Public School" />
                     </div>
 
                     <!-- Floating Sticker 2 -->
@@ -408,6 +439,7 @@
                                     </div>
                                     <p class="text-secondary small fst-italic mb-4">
                                         "<%# Eval("TestimonialText") %>"
+                                   
                                     </p>
                                 </div>
                                 <div class="d-flex align-items-center gap-3 pt-2">
@@ -436,8 +468,7 @@
                     <span class="c3-sticker c3-sticker-yellow mb-2">School Updates</span>
                     <h2 class="display-6 fw-bold text-dark c3-font-heading mb-0">Notices & Circulars</h2>
                 </div>
-                <a href="~/News/NewsEvents.aspx" runat="server" class="btn btn-outline-dark rounded-pill px-4">
-                    View All Circulars <i class="bi bi-arrow-right"></i>
+                <a href="~/News/NewsEvents.aspx" runat="server" class="btn btn-outline-dark rounded-pill px-4">View All Circulars <i class="bi bi-arrow-right"></i>
                 </a>
             </div>
 
@@ -453,8 +484,7 @@
                                 <h5 class="fw-bold text-dark mb-2 c3-font-heading" style="min-height: 48px;"><%# Eval("Title") %></h5>
                                 <p class="small text-muted mb-3 flex-grow-1"><%# Eval("Summary") != DBNull.Value ? Eval("Summary") : "" %></p>
                                 <div class="pt-2 border-top d-flex justify-content-between align-items-center">
-                                    <a href='<%# ResolveUrl("~/News/NewsDetail.aspx?id=" + Eval("NewsId")) %>' class="small fw-bold text-decoration-none" style="color: var(--c3-teal);">
-                                        Read Circular <i class="bi bi-arrow-right"></i>
+                                    <a href='<%# ResolveUrl("~/News/NewsDetail.aspx?id=" + Eval("NewsId")) %>' class="small fw-bold text-decoration-none" style="color: var(--c3-teal);">Read Circular <i class="bi bi-arrow-right"></i>
                                     </a>
                                     <%# !string.IsNullOrEmpty(Eval("AttachmentUrl")?.ToString()) ? "<span class='badge bg-danger'><i class='bi bi-file-earmark-pdf me-1'></i>PDF</span>" : "" %>
                                 </div>
@@ -470,9 +500,11 @@
     <section class="py-5 text-white text-center" style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0d9488 100%);">
         <div class="container py-4">
             <span class="badge bg-warning text-dark px-3 py-2 fw-bold text-uppercase mb-3">Academic Session 2026-27</span>
-            <h2 class="display-6 fw-bold c3-font-heading mb-3">Give Your Child the Foundation They Deserve</h2>
+
+            <h2 class="display-6 text-light fw-bold c3-font-heading mb-3">Give Your Child the Foundation They Deserve</h2>
             <p class="lead text-light opacity-90 max-w-700 mx-auto mb-4">
                 Admissions are open from Kindergarten to Class X. Download the complete prospectus and apply through our integrated ERP portal.
+           
             </p>
             <div class="d-flex flex-wrap justify-content-center gap-3">
                 <a id="lnkBottomAdmission" runat="server" target="_blank" class="c3-btn-bounce px-5 py-3">
@@ -507,7 +539,7 @@
                             </p>
                             <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 pt-3 border-top">
                                 <span class="badge bg-light text-muted border py-2 px-3">
-                                    <i class="bi bi-info-circle me-1"></i> Chetan Public School Official Bulletin
+                                    <i class="bi bi-info-circle me-1"></i>Chetan Public School Official Bulletin
                                 </span>
                                 <div>
                                     <asp:HyperLink ID="lnkModalAction" runat="server" Target="_blank" CssClass="c3-btn-bounce py-2 px-3 fs-6">
