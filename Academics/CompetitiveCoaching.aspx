@@ -104,7 +104,7 @@
 
                 <div class="mt-4 pt-3 border-top">
                     <a id="lnkApplyAdmission" runat="server" target="_blank" class="btn btn-warning fw-bold text-dark px-4 py-2 shadow-sm me-2">
-                        <i class="bi bi-pencil-square me-1"></i> Apply for 2026-27 Admission
+                        <i class="bi bi-pencil-square me-1"></i> Apply for <%: Chetancbsewebsite.BLL.SiteSettingsService.GetAcademicSession() %> Admission
                     </a>
                     <a href="~/StudentLife/Achievements.aspx" runat="server" class="btn btn-outline-primary px-4 py-2">
                         View Student Achievements <i class="bi bi-arrow-right ms-1"></i>

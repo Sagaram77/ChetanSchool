@@ -62,7 +62,7 @@
                                     <td class="px-3 text-center"><span class="badge bg-light text-dark border">Term I & Term II</span></td>
                                 </tr>
                                 <tr>
-                                    <td class="px-3 fw-bold text-primary">Secondary (Grade IX & X)</td>
+                                    <td class="px-3 fw-bold text-primary">Secondary &amp; Senior Secondary (Grade IX to XII)</td>
                                     <td class="px-3 small text-secondary">Integrated Board prep, Olympiad & competitive coaching, dedicated science labs, CBSE registration</td>
                                     <td class="px-3 text-center"><span class="badge bg-light text-dark border">Term I & Term II</span></td>
                                 </tr>

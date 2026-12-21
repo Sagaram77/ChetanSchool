@@ -10,10 +10,49 @@ namespace Chetancbsewebsite
         {
             if (!IsPostBack)
             {
+                LoadCarouselSlides();
                 LoadFeaturedNews();
                 LoadAdmissionLinks();
                 LoadParentTestimonials();
                 LoadNoticeModal();
+            }
+        }
+
+        private void LoadCarouselSlides()
+        {
+            try
+            {
+                DataTable dt = CarouselService.GetActiveSlides();
+                if (dt != null && dt.Rows.Count > 0)
+                {
+                    rptCarouselIndicators.DataSource = dt;
+                    rptCarouselIndicators.DataBind();
+
+                    rptCarouselSlides.DataSource = dt;
+                    rptCarouselSlides.DataBind();
+                }
+            }
+            catch (Exception)
+            {
+                // Graceful fallback
+            }
+        }
+
+        public string GetCarouselBadgeClass(object badgeStyleObj)
+        {
+            string style = (badgeStyleObj != null ? badgeStyleObj.ToString() : "yellow").Trim().ToLowerInvariant();
+            switch (style)
+            {
+                case "mint":
+                    return "c3-sticker c3-sticker-mint";
+                case "coral":
+                    return "c3-sticker c3-sticker-coral";
+                case "purple":
+                    return "c3-sticker c3-sticker-purple";
+                case "teal":
+                    return "c3-sticker c3-sticker-teal";
+                default:
+                    return "c3-sticker c3-sticker-yellow";
             }
         }
 

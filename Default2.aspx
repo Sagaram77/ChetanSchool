@@ -316,7 +316,7 @@
             <div class="d-flex flex-wrap justify-content-center gap-3 mb-5" data-aos="fade-up" data-aos-delay="200">
                 <a id="lnkHeroAdmission" runat="server" target="_blank" class="c2-btn-gold">
                     <i class="bi bi-pencil-square"></i>
-                    <span>Apply for Admission 2026-27 (ERP)</span>
+                    <span>Apply for Admission <%: Chetancbsewebsite.BLL.SiteSettingsService.GetAcademicSession() %> (ERP)</span>
                 </a>
                 <a href="~/About/AboutUs.aspx" runat="server" class="c2-btn-outline">
                     <i class="bi bi-bank"></i>
@@ -562,11 +562,11 @@
     <section class="py-5 text-center text-white" style="background: var(--c2-navy);">
         <div class="container py-4">
             <span class="badge px-3 py-2 text-uppercase mb-3" style="background: var(--c2-gold); color: #081735; font-weight: 700;">
-                Academic Session 2026-27
+                Academic Session <%: Chetancbsewebsite.BLL.SiteSettingsService.GetAcademicSession() %>
             </span>
             <h2 class="display-6 fw-bold c2-font-serif mb-3">Join a Community of Scholastic Excellence</h2>
             <p class="lead text-light opacity-75 max-w-700 mx-auto mb-4">
-                Enrollment is currently accepted for Kindergarten through Class X. Access digital applications directly through our ERP system.
+                Enrollment is currently accepted for Nursery through Class XII. Access digital applications directly through our ERP system.
             </p>
             <div class="d-flex flex-wrap justify-content-center gap-3">
                 <a id="lnkBottomAdmission" runat="server" target="_blank" class="c2-btn-gold px-5 py-3">

@@ -1,4 +1,4 @@
-<%@ Page Title="Home - Chetan Public School | CBSE Affiliated | Moulding Minds to Excel" Language="C#" MasterPageFile="~/MasterPages/Site.Master" AutoEventWireup="true" CodeBehind="Default.aspx.cs" Inherits="Chetancbsewebsite.Default" %>
+﻿<%@ Page Title="Home - Chetan Public School | CBSE Affiliated | Moulding Minds to Excel" Language="C#" MasterPageFile="~/MasterPages/Site.Master" AutoEventWireup="true" CodeBehind="Default.aspx.cs" Inherits="Chetancbsewebsite.Default" %>
 
 <asp:Content ID="Content1" ContentPlaceHolderID="HeadContent" runat="server">
     <style>
@@ -25,10 +25,10 @@
         .c3-sticker {
             display: inline-flex;
             align-items: center;
-            gap: 8px;
-            padding: 8px 18px;
+            gap: clamp(4px, 1.2vw, 8px);
+            padding: clamp(5px, 1.3vw, 8px) clamp(10px, 2.4vw, 18px);
             border-radius: 50px;
-            font-size: 0.88rem;
+            font-size: clamp(0.66rem, 2.2vw, 0.86rem);
             font-weight: 700;
             box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
             transition: transform 0.3s ease;
@@ -54,59 +54,302 @@
             color: #ffffff;
         }
 
+        .c3-hero-stickers {
+            display: flex;
+            flex-wrap: nowrap;
+            align-items: center;
+            gap: clamp(4px, 0.6vw, 8px);
+            width: 100%;
+            max-width: 100%;
+        }
+
+        .c3-hero-stickers .c3-sticker {
+            flex: 0 0 auto;
+            white-space: nowrap;
+            gap: clamp(3px, 0.45vw, 6px);
+            padding: clamp(4px, 0.55vw, 7px) clamp(7px, 0.85vw, 13px);
+            font-size: clamp(0.58rem, 0.76vw, 0.78rem);
+            line-height: 1.2;
+        }
+
+        .c3-hero-stickers .c3-sticker .bi {
+            flex-shrink: 0;
+        }
+
+        @media (min-width: 992px) and (max-width: 1199.98px) {
+            .c3-hero-stickers .c3-sticker {
+                padding: 4px 8px;
+                font-size: 0.62rem;
+                gap: 4px;
+            }
+        }
+
+        @media (max-width: 991.98px) {
+            .c3-hero-stickers .c3-sticker {
+                padding: clamp(4px, 1vw, 7px) clamp(6px, 1.7vw, 13px);
+                font-size: clamp(0.52rem, 2.05vw, 0.78rem);
+            }
+        }
+
+        .c3-notices-header {
+            min-width: 0;
+        }
+
+        .c3-notices-title-wrap {
+            min-width: 0;
+            flex: 1 1 auto;
+        }
+
+        .c3-notices-title-wrap h2 {
+            font-size: clamp(1.15rem, 3.8vw, 2.2rem);
+            line-height: 1.2;
+        }
+
+        .c3-notices-viewall {
+            white-space: nowrap !important;
+            flex-shrink: 0 !important;
+            font-size: clamp(0.72rem, 2.4vw, 0.92rem) !important;
+            padding: clamp(6px, 1.4vw, 8px) clamp(10px, 2.4vw, 18px) !important;
+        }
+
+        /* ---------------- Hero Right-Side Responsive Carousel ---------------- */
+        .c3-hero {
+            padding: clamp(22px, 2.8vw, 54px) 0 clamp(26px, 3.2vw, 62px);
+            overflow-x: hidden;
+            overflow-x: clip;
+        }
+
         .c3-hero-title {
-            font-size: 3.6rem;
+            font-size: clamp(1.42rem, 3vw, 3.25rem);
             font-weight: 700;
-            line-height: 1.15;
-            color: #ffffff;
-            margin-bottom: 20px;
-        }
-
-        @media (max-width: 991px) {
-            .c3-hero-title {
-                font-size: 2.5rem;
-            }
-        }
-
-        .c3-btn-bounce {
-            background: linear-gradient(135deg, #ff6b6b 0%, #ff8e53 100%);
+            line-height: 1.18;
+            letter-spacing: -0.01em;
             color: #ffffff !important;
-            font-weight: 800;
-            font-size: 1.05rem;
-            padding: 16px 36px;
-            border-radius: 50px;
-            border: none;
-            box-shadow: 0 10px 25px rgba(255, 107, 107, 0.4);
-            transition: all 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            text-shadow: 0 2px 14px rgba(0, 0, 0, 0.25);
+            margin-bottom: clamp(10px, 1.8vw, 16px);
+        }
+
+        .c3-cta-primary,
+        .c3-cta-secondary {
             display: inline-flex;
             align-items: center;
-            gap: 10px;
+            gap: clamp(5px, 1.4vw, 8px);
+            padding: clamp(8px, 1.9vw, 11px) clamp(14px, 3vw, 24px);
+            border-radius: 50px;
+            font-size: clamp(0.76rem, 2.4vw, 0.94rem);
+            font-weight: 700;
+            letter-spacing: 0.01em;
+            text-decoration: none !important;
+            box-shadow: 0 8px 22px rgba(0, 0, 0, 0.22);
+            transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease, border-color 0.25s ease, color 0.25s ease;
         }
 
-            .c3-btn-bounce:hover {
-                transform: translateY(-4px) scale(1.03);
-                box-shadow: 0 15px 35px rgba(255, 107, 107, 0.6);
-            }
-
-        .c3-btn-outline {
-            background: rgba(255, 255, 255, 0.1);
-            border: 2px solid rgba(255, 255, 255, 0.3);
+        .c3-cta-primary {
+            background: linear-gradient(135deg, var(--c3-coral) 0%, #f59e0b 100%);
             color: #ffffff !important;
-            font-weight: 700;
-            padding: 16px 32px;
-            border-radius: 50px;
+            border: 1.5px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .c3-cta-primary:hover,
+        .c3-cta-primary:focus-visible {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 28px rgba(255, 107, 107, 0.45);
+            color: #ffffff !important;
+        }
+
+        .c3-cta-secondary {
+            background: rgba(255, 255, 255, 0.14);
+            color: #ffffff !important;
+            border: 1.5px solid rgba(255, 255, 255, 0.42);
             backdrop-filter: blur(8px);
-            transition: all 0.3s ease;
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
+            -webkit-backdrop-filter: blur(8px);
         }
 
-            .c3-btn-outline:hover {
-                background: rgba(255, 255, 255, 0.25);
-                border-color: #ffffff;
-                transform: translateY(-3px);
+        .c3-cta-secondary:hover,
+        .c3-cta-secondary:focus-visible {
+            background: var(--c3-yellow);
+            border-color: var(--c3-yellow);
+            color: #0f172a !important;
+            transform: translateY(-2px);
+            box-shadow: 0 12px 28px rgba(255, 209, 102, 0.35);
+        }
+
+        .cps-hero-carousel {
+            position: relative;
+            width: 100%;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 24px 55px rgba(0, 0, 0, 0.38);
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            background: #0f172a;
+        }
+
+        .cps-hero-carousel .carousel-inner {
+            touch-action: pan-y;
+        }
+
+        .cps-hero-carousel .carousel-item {
+            transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .cps-hero-slide {
+            position: relative;
+            width: 100%;
+            height: clamp(260px, 44vh, 520px);
+            overflow: hidden;
+            background: #0f172a;
+        }
+
+        .cps-hero-slide img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            display: block;
+            transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .cps-hero-carousel .carousel-item.active .cps-hero-slide img {
+            transform: scale(1.015);
+        }
+
+        .cps-hero-slide-scrim {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(15, 23, 42, 0.05) 0%, rgba(15, 23, 42, 0.05) 62%, rgba(15, 23, 42, 0.55) 100%);
+            pointer-events: none;
+        }
+
+        /* Clean Chevron Arrows matching Reference 2 */
+        .cps-hero-nav {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 5;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            border: none;
+            background: rgba(15, 23, 42, 0.28);
+            color: rgba(255, 255, 255, 0.92);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            cursor: pointer;
+            transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+        }
+
+        .cps-hero-nav:hover,
+        .cps-hero-nav:focus-visible {
+            background: rgba(15, 23, 42, 0.65);
+            color: #ffffff;
+            transform: translateY(-50%) scale(1.08);
+            outline: 2px solid #ffd166;
+            outline-offset: 2px;
+        }
+
+        .cps-hero-prev {
+            left: 14px;
+        }
+
+        .cps-hero-next {
+            right: 14px;
+        }
+
+        /* Horizontal Dash Pagination Indicators matching Reference 2 */
+        .cps-hero-indicators {
+            position: absolute;
+            bottom: 16px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 5;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .cps-hero-indicators button {
+            width: 26px;
+            height: 3.5px;
+            padding: 0;
+            border: none;
+            border-radius: 2px;
+            background: rgba(255, 255, 255, 0.45);
+            cursor: pointer;
+            transition: background-color 0.3s ease, width 0.3s ease;
+        }
+
+        .cps-hero-indicators button.active {
+            width: 32px;
+            background: #ffffff;
+        }
+
+        .cps-hero-indicators button:focus-visible {
+            outline: 2px solid #ffd166;
+            outline-offset: 3px;
+        }
+
+        /* Tablet (768px - 991.98px) */
+        @media (max-width: 991.98px) {
+            .cps-hero-slide {
+                height: auto;
+                aspect-ratio: 16 / 9;
             }
+        }
+
+        /* Mobile (< 768px) */
+        @media (max-width: 767.98px) {
+            .cps-hero-carousel {
+                border-radius: 14px;
+            }
+
+            .cps-hero-slide {
+                height: auto;
+                aspect-ratio: 16 / 10;
+            }
+
+            .cps-hero-nav {
+                width: 36px;
+                height: 36px;
+                font-size: 1.2rem;
+            }
+
+            .cps-hero-prev {
+                left: 8px;
+            }
+
+            .cps-hero-next {
+                right: 8px;
+            }
+
+            .cps-hero-indicators {
+                bottom: 12px;
+                gap: 6px;
+            }
+
+            .cps-hero-indicators button {
+                width: 20px;
+                height: 3px;
+            }
+
+            .cps-hero-indicators button.active {
+                width: 26px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .cps-hero-carousel .carousel-item,
+            .cps-hero-slide img,
+            .cps-hero-nav,
+            .cps-hero-indicators button {
+                transition: none !important;
+            }
+        }
 
         /* Circular Hero Image Showcase */
         .c3-circle-frame {
@@ -209,6 +452,116 @@
                 box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
             }
 
+        /* ---------------- Parent Feedback Horizontal Carousel ---------------- */
+        .c3-testimonial-shell {
+            display: flex;
+            align-items: center;
+            gap: clamp(8px, 1.5vw, 18px);
+            position: relative;
+            max-width: 100%;
+        }
+
+        .c3-testimonial-viewport {
+            flex: 1 1 auto;
+            min-width: 0;
+            overflow: hidden;
+            padding: 12px 4px 18px;
+        }
+
+        .c3-testimonial-track {
+            --t-cols: 3;
+            --t-gap: 20px;
+            display: flex;
+            align-items: stretch;
+            gap: var(--t-gap);
+            transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+            will-change: transform;
+            touch-action: pan-y;
+        }
+
+        .c3-testimonial-slide {
+            flex: 0 0 calc((100% - (var(--t-cols) - 1) * var(--t-gap)) / var(--t-cols));
+            min-width: 0;
+            display: flex;
+        }
+
+        .c3-testimonial-slide .c3-love-bubble {
+            width: 100%;
+            padding: clamp(20px, 2.4vw, 30px);
+        }
+
+        .c3-testimonial-nav {
+            flex: 0 0 auto;
+            width: clamp(34px, 4vw, 44px);
+            height: clamp(34px, 4vw, 44px);
+            border-radius: 50%;
+            border: 1px solid #e2e8f0;
+            background: #ffffff;
+            color: #0f172a;
+            box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: clamp(0.95rem, 1.4vw, 1.15rem);
+            cursor: pointer;
+            transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+        }
+
+        .c3-testimonial-nav:hover,
+        .c3-testimonial-nav:focus-visible {
+            background: var(--c3-coral);
+            border-color: var(--c3-coral);
+            color: #ffffff;
+            transform: scale(1.06);
+            outline: 2px solid #ffd166;
+            outline-offset: 2px;
+        }
+
+        .c3-testimonial-dots {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+            margin-top: 8px;
+        }
+
+        .c3-testimonial-dots button {
+            width: 9px;
+            height: 9px;
+            padding: 0;
+            border: none;
+            border-radius: 50px;
+            background: #cbd5e1;
+            cursor: pointer;
+            transition: width 0.3s ease, background-color 0.3s ease;
+        }
+
+        .c3-testimonial-dots button.active {
+            width: 26px;
+            background: var(--c3-coral);
+        }
+
+        @media (max-width: 991.98px) {
+            .c3-testimonial-track {
+                --t-cols: 3;
+                --t-gap: 14px;
+            }
+        }
+
+        @media (max-width: 767.98px) {
+            .c3-testimonial-track {
+                --t-cols: 1;
+                --t-gap: 12px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .c3-testimonial-track,
+            .c3-testimonial-nav,
+            .c3-testimonial-dots button {
+                transition: none !important;
+            }
+        }
         /* ---------------- Pinboard Circulars ---------------- */
         .c3-pin-card {
             background: #ffffff;
@@ -224,6 +577,38 @@
                 transform: translateY(-6px);
                 box-shadow: 0 18px 35px rgba(0, 0, 0, 0.1);
             }
+        /* ---------------- Bottom Admissions Ribbon Single-Line CTAs ---------------- */
+        .c3-bottom-cta-row {
+            display: flex;
+            flex-wrap: nowrap;
+            justify-content: center;
+            align-items: center;
+            gap: clamp(6px, 1.8vw, 16px);
+            max-width: 100%;
+        }
+
+        .c3-bottom-cta-pill {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: clamp(4px, 1vw, 8px);
+            padding: clamp(8px, 1.8vw, 12px) clamp(10px, 2.5vw, 24px);
+            border-radius: 50px;
+            font-size: clamp(0.68rem, 2.4vw, 0.95rem);
+            font-weight: 700;
+            white-space: nowrap;
+            text-decoration: none !important;
+            box-shadow: 0 8px 22px rgba(0, 0, 0, 0.22);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+            flex-shrink: 1;
+            min-width: 0;
+        }
+
+        .c3-bottom-cta-pill:hover,
+        .c3-bottom-cta-pill:focus-visible {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.32);
+        }
     </style>
 </asp:Content>
 
@@ -231,37 +616,35 @@
     <!-- 1. HERO SECTION: Vibrant, Child-Centric & Engaging -->
     <section class="c3-hero">
         <div class="container position-relative" style="z-index: 2;">
-            <div class="row align-items-center g-5">
+            <div class="row align-items-center g-4 g-lg-5">
                 <!-- Left: Headline & Call to Action -->
-                <div class="col-lg-7" data-aos="fade-right">
-                    <div class="d-flex flex-wrap gap-2 mb-3">
+                <div class="col-lg-5" data-aos="fade-right">
+                    <div class="c3-hero-stickers mb-3">
                         <span class="c3-sticker c3-sticker-yellow">
-                            <i class="bi bi-mortarboard-fill"></i>CBSE AFFILIATED: 831020
+                            <i class="bi bi-mortarboard-fill"></i><span>CBSE AFFILIATED: 831020</span>
                         </span>
                         <span class="c3-sticker c3-sticker-mint">
-                            <i class="bi bi-heart-fill"></i>HOLISTIC CHILD CARE
+                            <i class="bi bi-heart-fill"></i><span>HOLISTIC CHILD CARE</span>
                         </span>
                         <span class="c3-sticker c3-sticker-coral">
-                            <i class="bi bi-star-fill"></i>100% BOARD RESULTS
+                            <i class="bi bi-star-fill"></i><span>100% BOARD RESULTS</span>
                         </span>
                     </div>
 
-                    <h1 class="c3-hero-title c3-font-heading">Where Joyful Curiosity Meets CBSE Scholastic Brilliance!
-                    </h1>
-                    <p class="lead text-light opacity-90 mb-4" style="font-size: 1.15rem; line-height: 1.75; max-width: 620px;">
-                        At Chetan Public School, Akshay Nagar, Hubballi, we nurture curious thinkers, creative artists, and resilient sports champions. 
-                        From play-based Kreedo pre-primary to 100% CBSE board distinctions, every child blossoms with confidence.
-                   
+                    <h1 class="c3-hero-title c3-font-heading">Where Joyful Curiosity Meets CBSE Scholastic Brilliance!</h1>
+                    <p class="lead text-light opacity-90 mb-3" style="font-size: 1rem; line-height: 1.65;">
+                        At Chetan Public School, Akshay Nagar, Hubballi, we nurture curious thinkers, creative artists, and resilient sports champions.
+                        From play-based Kreedo pre-primary to 100% CBSE board distinctions across Nursery to Class XII, every child blossoms with confidence.
                     </p>
 
                     <!-- Cheerful Action Buttons -->
-                    <div class="d-flex flex-wrap gap-3 mb-5">
-                        <a id="lnkHeroAdmission" runat="server" target="_blank" class="c3-btn-bounce">
-                            <i class="bi bi-stars fs-5"></i>
-                            <span>Enroll for 2026-27 (ERP)</span>
+                    <div class="d-flex flex-wrap gap-2 gap-sm-3 mb-3">
+                        <a id="lnkHeroAdmission" runat="server" target="_blank" class="c3-cta-primary">
+                            <i class="bi bi-stars"></i>
+                            <span>Enroll for <%: Chetancbsewebsite.BLL.SiteSettingsService.GetAcademicSession() %> (ERP)</span>
                         </a>
-                        <a href="~/StudentLife/Activities.aspx" runat="server" class="c3-btn-outline">
-                            <i class="bi bi-palette fs-5"></i>
+                        <a href="~/StudentLife/Activities.aspx" runat="server" class="c3-cta-secondary">
+                            <i class="bi bi-palette"></i>
                             <span>Life Inside CPS</span>
                         </a>
                     </div>
@@ -270,37 +653,67 @@
                     <div class="d-flex flex-wrap gap-3">
                         <div class="d-flex align-items-center gap-2 small text-light opacity-90">
                             <i class="bi bi-check-circle-fill" style="color: var(--c3-yellow);"></i>100% ClassEdge Tech
-                       
                         </div>
                         <div class="d-flex align-items-center gap-2 small text-light opacity-90">
                             <i class="bi bi-check-circle-fill" style="color: var(--c3-mint);"></i>Taekwondo & Skating
-                       
                         </div>
                         <div class="d-flex align-items-center gap-2 small text-light opacity-90">
                             <i class="bi bi-check-circle-fill" style="color: var(--c3-coral);"></i>Safe GPS Bus Fleet
-                       
                         </div>
                     </div>
                 </div>
 
-                <!-- Right: Visual Circular Image Showcase with Floating Stickers -->
-                <div class="col-lg-5 text-center position-relative" data-aos="fade-left">
-                    <!-- Floating Sticker 1 -->
-                    <div class="c3-float-tag c3-tag-top c3-sticker-yellow">
-                        <i class="bi bi-trophy-fill text-dark"></i>
-                        <span class="text-dark">100% Board Pass History</span>
-                    </div>
+                <!-- Right: Responsive Dynamic Carousel beside Heading -->
+                <div class="col-lg-7" data-aos="fade-left">
+                    <div id="cpsCampusCarousel"
+                         class="carousel slide cps-hero-carousel"
+                         data-bs-ride="carousel"
+                         data-bs-interval="5500"
+                         data-bs-pause="hover"
+                         data-bs-touch="true"
+                         role="region"
+                         aria-roledescription="carousel"
+                         aria-label="Chetan Public School Campus Highlights">
 
-                    <!-- Circular Frame -->
-                    <div class="c3-circle-frame">
-                        <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=800&q=80"
-                            alt="Joyful Learning at Chetan Public School" />
-                    </div>
+                        <div class="carousel-inner">
+                            <asp:Repeater ID="rptCarouselSlides" runat="server">
+                                <ItemTemplate>
+                                    <div class='<%# Container.ItemIndex == 0 ? "carousel-item active" : "carousel-item" %>'>
+                                        <div class="cps-hero-slide">
+                                            <img src='<%# ResolveUrl(Eval("ImageUrl").ToString()) %>'
+                                                 alt='<%# Server.HtmlEncode(Eval("ImageAlt").ToString()) %>'
+                                                 loading='<%# Container.ItemIndex == 0 ? "eager" : "lazy" %>'
+                                                 decoding="async"
+                                                 onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=1200&q=80';" />
+                                            <div class="cps-hero-slide-scrim"></div>
+                                        </div>
+                                    </div>
+                                </ItemTemplate>
+                            </asp:Repeater>
+                        </div>
 
-                    <!-- Floating Sticker 2 -->
-                    <div class="c3-float-tag c3-tag-bottom c3-sticker-coral">
-                        <i class="bi bi-robot text-white"></i>
-                        <span class="text-white">Robotics & Space Tech Lab</span>
+                        <!-- Navigation Arrows -->
+                        <button class="cps-hero-nav cps-hero-prev" type="button" data-bs-target="#cpsCampusCarousel" data-bs-slide="prev" aria-label="Previous slide">
+                            <i class="bi bi-chevron-left" aria-hidden="true"></i>
+                        </button>
+                        <button class="cps-hero-nav cps-hero-next" type="button" data-bs-target="#cpsCampusCarousel" data-bs-slide="next" aria-label="Next slide">
+                            <i class="bi bi-chevron-right" aria-hidden="true"></i>
+                        </button>
+
+                        <!-- Dash Pagination Indicators -->
+                        <div class="cps-hero-indicators" role="tablist" aria-label="Slide pagination">
+                            <asp:Repeater ID="rptCarouselIndicators" runat="server">
+                                <ItemTemplate>
+                                    <button type="button"
+                                            data-bs-target="#cpsCampusCarousel"
+                                            data-bs-slide-to='<%# Container.ItemIndex %>'
+                                            class='<%# Container.ItemIndex == 0 ? "active" : "" %>'
+                                            aria-current='<%# Container.ItemIndex == 0 ? "true" : "false" %>'
+                                            aria-label='<%# "Go to slide " + (Container.ItemIndex + 1) %>'>
+                                    </button>
+                                </ItemTemplate>
+                            </asp:Repeater>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -411,7 +824,7 @@
                     <div class="card h-100 border-0 p-4 rounded-4 shadow-sm" style="border-top: 5px solid var(--c3-coral) !important;">
                         <span class="badge bg-danger text-white align-self-start fw-bold mb-3 px-3 py-1">STAGE 4</span>
                         <h4 class="fw-bold text-dark c3-font-heading">Future Leaders</h4>
-                        <div class="text-muted small mb-2 fw-semibold">Classes IX & X</div>
+                        <div class="text-muted small mb-2 fw-semibold">Classes IX to XII</div>
                         <p class="small text-muted mb-0">CBSE board excellence, IIT/NEET foundation with Chetan PU Science College, and career mentorship.</p>
                     </div>
                 </div>
@@ -428,47 +841,59 @@
                 <p class="text-muted">Hear from families whose children thrive inside the classrooms and playgrounds of Chetan Public School.</p>
             </div>
 
-            <div class="row g-4">
-                <asp:Repeater ID="rptParentTestimonials" runat="server">
-                    <ItemTemplate>
-                        <div class="col-md-4" data-aos="fade-up" data-aos-delay="<%# (Container.ItemIndex % 3 + 1) * 100 %>">
-                            <div class="c3-love-bubble h-100 d-flex flex-column justify-content-between">
-                                <div>
-                                    <div class="text-warning mb-2 fs-5">
-                                        <%# GetStarHtml(Convert.ToInt32(Eval("Rating"))) %>
+            <div class="c3-testimonial-shell" id="cpsTestimonialCarousel" role="region" aria-roledescription="carousel" aria-label="Parent Testimonials">
+                <button type="button" id="btnTestimonialPrev" class="c3-testimonial-nav" aria-label="Previous testimonial">
+                    <i class="bi bi-chevron-left" aria-hidden="true"></i>
+                </button>
+
+                <div class="c3-testimonial-viewport" id="cpsTestimonialViewport">
+                    <div class="c3-testimonial-track" id="cpsTestimonialTrack">
+                        <asp:Repeater ID="rptParentTestimonials" runat="server">
+                            <ItemTemplate>
+                                <div class="c3-testimonial-slide">
+                                    <div class="c3-love-bubble h-100 d-flex flex-column justify-content-between">
+                                        <div>
+                                            <div class="text-warning mb-2 fs-5">
+                                                <%# GetStarHtml(Convert.ToInt32(Eval("Rating"))) %>
+                                            </div>
+                                            <p class="text-secondary small fst-italic mb-4">
+                                                "<%# Eval("TestimonialText") %>"
+                                            </p>
+                                        </div>
+                                        <div class="d-flex align-items-center gap-3 pt-2">
+                                            <%# !string.IsNullOrEmpty(Eval("PhotoUrl") as string) ?
+                                                "<img src='" + ResolveUrl(Eval("PhotoUrl").ToString()) + "' alt='" + Eval("ParentName") + "' class='rounded-circle shadow-sm flex-shrink-0' style='width: 44px; height: 44px; object-fit: cover;' />" :
+                                                "<div class='rounded-circle text-white d-flex align-items-center justify-content-center fw-bold flex-shrink-0' style='width: 44px; height: 44px; background: " + GetAvatarColor(Container.ItemIndex) + "; font-size: 0.95rem;'>" + 
+                                                Chetancbsewebsite.BLL.TestimonialService.GetInitials(Eval("ParentName").ToString()) + "</div>" %>
+                                            <div class="min-w-0">
+                                                <h6 class="fw-bold text-dark mb-0 c3-font-heading"><%# Eval("ParentName") %></h6>
+                                                <small class="text-muted"><%# Eval("ChildClass") %></small>
+                                            </div>
+                                        </div>
                                     </div>
-                                    <p class="text-secondary small fst-italic mb-4">
-                                        "<%# Eval("TestimonialText") %>"
-                                   
-                                    </p>
                                 </div>
-                                <div class="d-flex align-items-center gap-3 pt-2">
-                                    <%# !string.IsNullOrEmpty(Eval("PhotoUrl") as string) ?
-                                        "<img src='" + ResolveUrl(Eval("PhotoUrl").ToString()) + "' alt='" + Eval("ParentName") + "' class='rounded-circle shadow-sm flex-shrink-0' style='width: 44px; height: 44px; object-fit: cover;' />" :
-                                        "<div class='rounded-circle text-white d-flex align-items-center justify-content-center fw-bold flex-shrink-0' style='width: 44px; height: 44px; background: " + GetAvatarColor(Container.ItemIndex) + "; font-size: 0.95rem;'>" + 
-                                        Chetancbsewebsite.BLL.TestimonialService.GetInitials(Eval("ParentName").ToString()) + "</div>" %>
-                                    <div>
-                                        <h6 class="fw-bold text-dark mb-0 c3-font-heading"><%# Eval("ParentName") %></h6>
-                                        <small class="text-muted"><%# Eval("ChildClass") %></small>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </ItemTemplate>
-                </asp:Repeater>
+                            </ItemTemplate>
+                        </asp:Repeater>
+                    </div>
+                </div>
+
+                <button type="button" id="btnTestimonialNext" class="c3-testimonial-nav" aria-label="Next testimonial">
+                    <i class="bi bi-chevron-right" aria-hidden="true"></i>
+                </button>
             </div>
+            <div class="c3-testimonial-dots" id="cpsTestimonialDots" role="tablist" aria-label="Testimonial pagination"></div>
         </div>
     </section>
 
-    <!-- 5. NOTICE BOARD & CIRCULARS (Dynamic Repeater) -->
+        <!-- 5. NOTICE BOARD & CIRCULARS (Dynamic Repeater) -->
     <section class="py-5" style="background: #f8fafc;">
         <div class="container py-4">
-            <div class="d-flex flex-wrap justify-content-between align-items-center mb-4">
-                <div>
+            <div class="c3-notices-header d-flex flex-nowrap justify-content-between align-items-center gap-2 mb-4">
+                <div class="c3-notices-title-wrap">
                     <span class="c3-sticker c3-sticker-yellow mb-2">School Updates</span>
                     <h2 class="display-6 fw-bold text-dark c3-font-heading mb-0">Notices & Circulars</h2>
                 </div>
-                <a href="~/News/NewsEvents.aspx" runat="server" class="btn btn-outline-dark rounded-pill px-4">View All Circulars <i class="bi bi-arrow-right"></i>
+                <a href="~/News/NewsEvents.aspx" runat="server" class="btn btn-outline-dark rounded-pill c3-notices-viewall">View All Circulars <i class="bi bi-arrow-right"></i>
                 </a>
             </div>
 
@@ -499,21 +924,22 @@
     <!-- 6. HIGH CONVERTING ADMISSIONS RIBBON (Dynamic ERP / Drive Link) -->
     <section class="py-5 text-white text-center" style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0d9488 100%);">
         <div class="container py-4">
-            <span class="badge bg-warning text-dark px-3 py-2 fw-bold text-uppercase mb-3">Academic Session 2026-27</span>
+            <span class="badge bg-warning text-dark px-3 py-2 fw-bold text-uppercase mb-3">Academic Session <%: Chetancbsewebsite.BLL.SiteSettingsService.GetAcademicSession() %></span>
 
             <h2 class="display-6 text-light fw-bold c3-font-heading mb-3">Give Your Child the Foundation They Deserve</h2>
             <p class="lead text-light opacity-90 max-w-700 mx-auto mb-4">
-                Admissions are open from Kindergarten to Class X. Download the complete prospectus and apply through our integrated ERP portal.
+                Admissions are open from Nursery to Class XII. Download the complete prospectus and apply through our integrated ERP portal.
            
             </p>
-            <div class="d-flex flex-wrap justify-content-center gap-3">
-                <a id="lnkBottomAdmission" runat="server" target="_blank" class="c3-btn-bounce px-5 py-3">
-                    <i class="bi bi-box-arrow-up-right fs-5"></i>
+       
+            <div class="c3-bottom-cta-row">
+                <a id="lnkBottomAdmission" runat="server" target="_blank" class="c3-bottom-cta-pill c3-sticker-yellow">
+                    <i class="bi bi-mortarboard-fill"></i>
                     <span>Apply via ERP / Google Drive</span>
                 </a>
-                <a href="~/Contact/ContactUs.aspx" runat="server" class="c3-btn-outline px-4 py-3">
-                    <i class="bi bi-geo-alt fs-5"></i>
-                    <span>Campus Visit & Tour</span>
+                <a href="~/Contact/ContactUs.aspx" runat="server" class="c3-bottom-cta-pill c3-sticker-coral">
+                    <i class="bi bi-star-fill"></i>
+                    <span>Campus Visit &amp; Tour</span>
                 </a>
             </div>
         </div>
@@ -554,4 +980,250 @@
             </div>
         </div>
     </asp:Panel>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            var carouselEl = document.getElementById('cpsCampusCarousel');
+            if (!carouselEl || !window.bootstrap || !bootstrap.Carousel) return;
+
+            var prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            var carouselInstance = bootstrap.Carousel.getOrCreateInstance(carouselEl, {
+                interval: prefersReducedMotion ? false : 5500,
+                ride: prefersReducedMotion ? false : 'carousel',
+                touch: true,
+                pause: 'hover',
+                wrap: true
+            });
+
+            var indicatorButtons = document.querySelectorAll('.cps-hero-indicators button');
+            carouselEl.addEventListener('slide.bs.carousel', function (event) {
+                indicatorButtons.forEach(function (btn, idx) {
+                    var isActive = idx === event.to;
+                    btn.classList.toggle('active', isActive);
+                    btn.setAttribute('aria-current', isActive ? 'true' : 'false');
+                });
+            });
+
+            carouselEl.addEventListener('keydown', function (event) {
+                if (event.key === 'ArrowLeft') {
+                    event.preventDefault();
+                    carouselInstance.prev();
+                } else if (event.key === 'ArrowRight') {
+                    event.preventDefault();
+                    carouselInstance.next();
+                }
+            });
+        });
+    </script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            var shell = document.getElementById('cpsTestimonialCarousel');
+            var viewport = document.getElementById('cpsTestimonialViewport');
+            var track = document.getElementById('cpsTestimonialTrack');
+            var prevBtn = document.getElementById('btnTestimonialPrev');
+            var nextBtn = document.getElementById('btnTestimonialNext');
+            var dotsWrap = document.getElementById('cpsTestimonialDots');
+            if (!shell || !viewport || !track) return;
+
+            var slides = Array.prototype.slice.call(track.querySelectorAll('.c3-testimonial-slide'));
+            var total = slides.length;
+            if (total === 0) {
+                if (prevBtn) prevBtn.style.display = 'none';
+                if (nextBtn) nextBtn.style.display = 'none';
+                return;
+            }
+
+            var prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            var currentIndex = 0;
+            var autoplayTimer = null;
+            var AUTOPLAY_MS = 4500;
+            var dotButtons = [];
+
+            function getVisibleCols() {
+                return window.innerWidth < 768 ? 1 : 3;
+            }
+
+            function getMaxIndex() {
+                return Math.max(0, total - getVisibleCols());
+            }
+
+            function getStepWidth() {
+                var firstSlide = slides[0];
+                if (!firstSlide) return 0;
+                var style = window.getComputedStyle(track);
+                var gap = parseFloat(style.columnGap || style.gap) || 0;
+                return firstSlide.getBoundingClientRect().width + gap;
+            }
+
+            function rebuildDots() {
+                if (!dotsWrap) return;
+                dotsWrap.innerHTML = '';
+                dotButtons = [];
+                var maxIdx = getMaxIndex();
+                if (maxIdx <= 0) return;
+
+                for (var d = 0; d <= maxIdx; d++) {
+                    (function (idx) {
+                        var btn = document.createElement('button');
+                        btn.type = 'button';
+                        btn.setAttribute('aria-label', 'Go to testimonial position ' + (idx + 1));
+                        btn.addEventListener('click', function () {
+                            goTo(idx, true);
+                            resetAutoplay();
+                        });
+                        dotsWrap.appendChild(btn);
+                        dotButtons.push(btn);
+                    })(d);
+                }
+            }
+
+            function updateControlsVisibility() {
+                var canScroll = getMaxIndex() > 0;
+                if (prevBtn) prevBtn.style.display = canScroll ? 'inline-flex' : 'none';
+                if (nextBtn) nextBtn.style.display = canScroll ? 'inline-flex' : 'none';
+                if (dotsWrap) dotsWrap.style.display = canScroll ? 'flex' : 'none';
+            }
+
+            function updateDots() {
+                dotButtons.forEach(function (btn, idx) {
+                    var active = idx === currentIndex;
+                    btn.classList.toggle('active', active);
+                    btn.setAttribute('aria-current', active ? 'true' : 'false');
+                });
+            }
+
+            function applyTransform(animate) {
+                var maxIdx = getMaxIndex();
+                if (currentIndex > maxIdx) currentIndex = maxIdx;
+                if (currentIndex < 0) currentIndex = 0;
+
+                var step = getStepWidth();
+                if (!animate || prefersReducedMotion) {
+                    track.style.transition = 'none';
+                } else {
+                    track.style.transition = 'transform 0.6s cubic-bezier(0.22, 1, 0.36, 1)';
+                }
+                track.style.transform = 'translate3d(' + (-currentIndex * step) + 'px, 0, 0)';
+                if (!animate || prefersReducedMotion) {
+                    track.offsetHeight;
+                }
+                updateDots();
+            }
+
+            function goTo(targetIndex, animate) {
+                var maxIdx = getMaxIndex();
+                if (maxIdx <= 0) {
+                    currentIndex = 0;
+                    applyTransform(false);
+                    return;
+                }
+                if (targetIndex > maxIdx) {
+                    currentIndex = 0;
+                } else if (targetIndex < 0) {
+                    currentIndex = maxIdx;
+                } else {
+                    currentIndex = targetIndex;
+                }
+                applyTransform(animate);
+            }
+
+            function nextSlide() {
+                goTo(currentIndex + 1, true);
+            }
+
+            function prevSlide() {
+                goTo(currentIndex - 1, true);
+            }
+
+            function startAutoplay() {
+                if (prefersReducedMotion || getMaxIndex() <= 0) return;
+                stopAutoplay();
+                autoplayTimer = window.setInterval(nextSlide, AUTOPLAY_MS);
+            }
+
+            function stopAutoplay() {
+                if (autoplayTimer) {
+                    window.clearInterval(autoplayTimer);
+                    autoplayTimer = null;
+                }
+            }
+
+            function resetAutoplay() {
+                stopAutoplay();
+                startAutoplay();
+            }
+
+            if (prevBtn) {
+                prevBtn.addEventListener('click', function () {
+                    prevSlide();
+                    resetAutoplay();
+                });
+            }
+            if (nextBtn) {
+                nextBtn.addEventListener('click', function () {
+                    nextSlide();
+                    resetAutoplay();
+                });
+            }
+
+            shell.addEventListener('mouseenter', stopAutoplay);
+            shell.addEventListener('mouseleave', startAutoplay);
+            shell.addEventListener('focusin', stopAutoplay);
+            shell.addEventListener('focusout', startAutoplay);
+
+            var touchStartX = 0;
+            var touchStartY = 0;
+            var touchDeltaX = 0;
+            var touchActive = false;
+
+            viewport.addEventListener('touchstart', function (e) {
+                if (e.touches.length !== 1 || getMaxIndex() <= 0) return;
+                touchStartX = e.touches[0].clientX;
+                touchStartY = e.touches[0].clientY;
+                touchDeltaX = 0;
+                touchActive = true;
+                stopAutoplay();
+            }, { passive: true });
+
+            viewport.addEventListener('touchmove', function (e) {
+                if (!touchActive || e.touches.length !== 1) return;
+                touchDeltaX = e.touches[0].clientX - touchStartX;
+            }, { passive: true });
+
+            viewport.addEventListener('touchend', function (e) {
+                if (!touchActive) return;
+                touchActive = false;
+                var endY = (e.changedTouches && e.changedTouches[0]) ? e.changedTouches[0].clientY : touchStartY;
+                var deltaY = Math.abs(endY - touchStartY);
+                if (Math.abs(touchDeltaX) > 40 && Math.abs(touchDeltaX) > deltaY) {
+                    if (touchDeltaX < 0) {
+                        nextSlide();
+                    } else {
+                        prevSlide();
+                    }
+                }
+                resetAutoplay();
+            }, { passive: true });
+
+            var lastMaxIdx = getMaxIndex();
+            var resizeTimer = null;
+            window.addEventListener('resize', function () {
+                window.clearTimeout(resizeTimer);
+                resizeTimer = window.setTimeout(function () {
+                    var newMaxIdx = getMaxIndex();
+                    if (newMaxIdx !== lastMaxIdx) {
+                        lastMaxIdx = newMaxIdx;
+                        rebuildDots();
+                        updateControlsVisibility();
+                        resetAutoplay();
+                    }
+                    applyTransform(false);
+                }, 120);
+            });
+
+            rebuildDots();
+            updateControlsVisibility();
+            applyTransform(false);
+            startAutoplay();
+        });
+    </script>
 </asp:Content>

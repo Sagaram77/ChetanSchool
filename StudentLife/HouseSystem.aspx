@@ -25,7 +25,7 @@
                 <h2 class="fw-bold text-primary mb-3">Instilling Discipline, Healthy Rivalry & Team Spirit</h2>
                 
                 <p class="lead text-primary fw-semibold">
-                    The House System is the heartbeat of student life at Chetan Public School. It divides the entire student body from Primary to Grade 10 into four distinct color-coded houses to promote leadership, healthy competition, and collective responsibility.
+                    The House System is the heartbeat of student life at Chetan Public School. It divides the entire student body from Nursery to Class XII into four distinct color-coded houses to promote leadership, healthy competition, and collective responsibility.
                 </p>
 
                 <p class="text-secondary">

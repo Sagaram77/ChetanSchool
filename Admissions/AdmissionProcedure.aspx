@@ -23,10 +23,10 @@
         <div class="card border-0 bg-primary text-white rounded-4 p-4 p-md-5 mb-5 shadow position-relative overflow-hidden">
             <div class="row align-items-center position-relative" style="z-index: 2;">
                 <div class="col-lg-8">
-                    <span class="badge bg-warning text-dark px-3 py-2 fw-bold text-uppercase mb-3">Admissions Open 2026-27</span>
+                    <span class="badge bg-warning text-dark px-3 py-2 fw-bold text-uppercase mb-3">Admissions Open <%: Chetancbsewebsite.BLL.SiteSettingsService.GetAcademicSession() %></span>
                     <h2 class="display-6 fw-bold mb-3">Begin Your Child's Journey of Excellence at Chetan Public School</h2>
                     <p class="lead mb-4 text-white-50">
-                        We welcome students from Pre-Primary (Nursery, LKG, UKG) to Grade X. Complete your admission application conveniently through our online portal or visit our admissions office.
+                        We welcome students from Nursery to Class XII. Complete your admission application conveniently through our online portal or visit our admissions office.
                     </p>
                     <div class="d-flex flex-wrap gap-3">
                         <asp:HyperLink ID="lnkOnlineAdmission" runat="server" Target="_blank" CssClass="btn btn-warning btn-lg px-4 fw-bold text-dark shadow-sm">
@@ -137,7 +137,7 @@
                                     <td>6 Years complete (As per NEP & Govt. norms)</td>
                                 </tr>
                                 <tr>
-                                    <td class="fw-semibold">Grade II to X</td>
+                                    <td class="fw-semibold">Grade II to XII</td>
                                     <td>Subsequent age corresponding to standard completed</td>
                                 </tr>
                             </tbody>

@@ -63,7 +63,7 @@
                 <ul class="list-group list-group-flush small bg-transparent">
                     <li class="list-group-item bg-transparent px-0 py-2 d-flex align-items-center gap-2">
                         <i class="bi bi-check-circle-fill text-success"></i>
-                        <span>Top Header Bar <strong>"Admissions 2026-27"</strong> button</span>
+                        <span>Top Header Bar <strong>"Admissions <%: Chetancbsewebsite.BLL.SiteSettingsService.GetAcademicSession() %>"</strong> button</span>
                     </li>
                     <li class="list-group-item bg-transparent px-0 py-2 d-flex align-items-center gap-2">
                         <i class="bi bi-check-circle-fill text-success"></i>

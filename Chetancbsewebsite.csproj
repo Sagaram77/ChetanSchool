@@ -137,6 +137,7 @@
     <Compile Include="BLL\TestimonialService.cs" />
     <Compile Include="BLL\ContactService.cs" />
     <Compile Include="BLL\FacilityService.cs" />
+    <Compile Include="BLL\CarouselService.cs" />
     <Compile Include="MasterPages\Site.Master.cs">
       <DependentUpon>Site.Master</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>

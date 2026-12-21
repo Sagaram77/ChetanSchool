@@ -148,8 +148,40 @@
             </div>
         </div>
 
-        <!-- Administration Quick Shortcuts -->
+        <!-- Administration Quick Shortcuts & Academic Session Management -->
         <div class="col-lg-4">
+            <!-- Academic Session Management -->
+            <div class="card border-0 shadow-sm rounded-4 mb-4">
+                <div class="card-header bg-white py-3 border-bottom d-flex justify-content-between align-items-center">
+                    <h6 class="m-0 fw-bold text-primary"><i class="bi bi-calendar2-check text-warning me-2"></i>Academic Session Management</h6>
+                    <span class="badge bg-primary text-white">
+                        Active: <asp:Literal ID="litActiveSession" runat="server" Text="2026-27" />
+                    </span>
+                </div>
+                <div class="card-body p-3">
+                    <asp:Panel ID="pnlSessionAlert" runat="server" Visible="false" CssClass="alert alert-dismissible fade show mb-3 py-2 px-3 small" role="alert">
+                        <asp:Literal ID="litSessionAlert" runat="server" />
+                        <button type="button" class="btn-close btn-sm" data-bs-dismiss="alert" aria-label="Close"></button>
+                    </asp:Panel>
+
+                    <label for="<%= txtAcademicSession.ClientID %>" class="form-label small fw-semibold text-secondary mb-1">
+                        Active Academic Session (e.g., 2026-27 or 2027-28)
+                    </label>
+                    <div class="input-group mb-2">
+                        <asp:TextBox ID="txtAcademicSession" runat="server" CssClass="form-control" MaxLength="9" placeholder="2026-27" />
+                        <asp:Button ID="btnSaveSession" runat="server" Text="Update" CssClass="btn btn-primary fw-bold px-3" OnClick="btnSaveSession_Click" ValidationGroup="AcademicSessionGroup" />
+                    </div>
+                    <asp:RequiredFieldValidator ID="rfvAcademicSession" runat="server" ControlToValidate="txtAcademicSession"
+                        ErrorMessage="Academic session is required." CssClass="text-danger small d-block" Display="Dynamic" ValidationGroup="AcademicSessionGroup" />
+                    <asp:RegularExpressionValidator ID="revAcademicSession" runat="server" ControlToValidate="txtAcademicSession"
+                        ValidationExpression="^\d{4}-\d{2,4}$"
+                        ErrorMessage="Use format YYYY-YY (e.g., 2026-27 or 2027-28)." CssClass="text-danger small d-block" Display="Dynamic" ValidationGroup="AcademicSessionGroup" />
+                    <div class="small text-muted mt-2">
+                        <i class="bi bi-info-circle me-1"></i>Updates <strong>Admissions</strong>, <strong>Enroll (ERP)</strong>, and <strong>Academic Session</strong> labels site-wide.
+                    </div>
+                </div>
+            </div>
+
             <div class="card border-0 shadow-sm rounded-4 mb-4">
                 <div class="card-header bg-white py-3 border-bottom">
                     <h6 class="m-0 fw-bold text-primary"><i class="bi bi-lightning-charge me-2"></i> Quick Actions</h6>

@@ -95,17 +95,17 @@
                                 </tr>
                                 <tr>
                                     <td class="px-3 fw-bold text-primary">January</td>
-                                    <td class="px-3 text-secondary small">Makar Sankranti, Pre-Board Examination – 1 for Class X, Republic Day Parade & Drills.</td>
+                                    <td class="px-3 text-secondary small">Makar Sankranti, Pre-Board Examination – 1 for Classes X &amp; XII, Republic Day Parade &amp; Drills.</td>
                                     <td class="px-3 text-secondary small">Makar Sankranti, Republic Day</td>
                                 </tr>
                                 <tr>
                                     <td class="px-3 fw-bold text-primary">February</td>
-                                    <td class="px-3 text-secondary small">Pre-Board Examination – 2 for Class X, Practical Laboratory Assessments, Farewell to Class X.</td>
+                                    <td class="px-3 text-secondary small">Pre-Board Examination – 2 for Classes X &amp; XII, Practical Laboratory Assessments, Farewell to Classes X &amp; XII.</td>
                                     <td class="px-3 text-secondary small">Maha Shivratri</td>
                                 </tr>
                                 <tr>
                                     <td class="px-3 fw-bold text-primary">March</td>
-                                    <td class="px-3 text-secondary small">CBSE All India Secondary School Board Exams (Class X), Annual Final Examinations (Grades 1 – 9).</td>
+                                    <td class="px-3 text-secondary small">CBSE Board Examinations (Classes X &amp; XII), Annual Final Examinations.</td>
                                     <td class="px-3 text-secondary small">Holi, Good Friday</td>
                                 </tr>
                                 <tr>

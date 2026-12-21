@@ -24,6 +24,24 @@ namespace Chetancbsewebsite
         protected global::System.Web.UI.HtmlControls.HtmlAnchor lnkHeroAdmission;
 
         /// <summary>
+        /// rptCarouselSlides control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Repeater rptCarouselSlides;
+
+        /// <summary>
+        /// rptCarouselIndicators control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Repeater rptCarouselIndicators;
+
+        /// <summary>
         /// rptParentTestimonials control.
         /// </summary>
         /// <remarks>

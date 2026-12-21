@@ -64,5 +64,40 @@ namespace Chetancbsewebsite.Admin
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
         protected global::System.Web.UI.WebControls.GridView gvRecentTestimonials;
+
+        /// <summary>
+        /// litActiveSession control.
+        /// </summary>
+        protected global::System.Web.UI.WebControls.Literal litActiveSession;
+
+        /// <summary>
+        /// pnlSessionAlert control.
+        /// </summary>
+        protected global::System.Web.UI.WebControls.Panel pnlSessionAlert;
+
+        /// <summary>
+        /// litSessionAlert control.
+        /// </summary>
+        protected global::System.Web.UI.WebControls.Literal litSessionAlert;
+
+        /// <summary>
+        /// txtAcademicSession control.
+        /// </summary>
+        protected global::System.Web.UI.WebControls.TextBox txtAcademicSession;
+
+        /// <summary>
+        /// btnSaveSession control.
+        /// </summary>
+        protected global::System.Web.UI.WebControls.Button btnSaveSession;
+
+        /// <summary>
+        /// rfvAcademicSession control.
+        /// </summary>
+        protected global::System.Web.UI.WebControls.RequiredFieldValidator rfvAcademicSession;
+
+        /// <summary>
+        /// revAcademicSession control.
+        /// </summary>
+        protected global::System.Web.UI.WebControls.RegularExpressionValidator revAcademicSession;
     }
 }

@@ -100,7 +100,7 @@
                     <div class="accordion-item border-0">
                         <h2 class="accordion-header" id="headingFour">
                             <button class="accordion-button collapsed fw-bold text-primary" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
-                                <i class="bi bi-mortarboard-fill text-warning me-2"></i> Secondary Wing (Classes IX & X)
+                                <i class="bi bi-mortarboard-fill text-warning me-2"></i> Secondary &amp; Senior Secondary Wing (Classes IX to XII)
                             </button>
                         </h2>
                         <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#curriculumAccordion">
@@ -165,7 +165,7 @@
                 </div>
 
                 <div class="card border-0 shadow-sm rounded-4 bg-primary text-white p-4">
-                    <h5 class="fw-bold text-warning mb-2">Admissions 2026-27</h5>
+                    <h5 class="fw-bold text-warning mb-2">Admissions <%: Chetancbsewebsite.BLL.SiteSettingsService.GetAcademicSession() %></h5>
                     <p class="small text-white-50 mb-3">Online admission application forms are available via Google Drive / ERP.</p>
                     <a id="lnkSidebarAdmission" runat="server" target="_blank" class="btn btn-warning fw-bold text-dark w-100">
                         <i class="bi bi-box-arrow-up-right me-1"></i> Open Admission Form

@@ -241,7 +241,7 @@ IF NOT EXISTS (SELECT 1 FROM [dbo].[NewsAnnouncements])
 BEGIN
     INSERT INTO [dbo].[NewsAnnouncements] ([Title], [Summary], [ContentDetails], [Category], [PublishedDate], [IsTicker], [IsFeatured])
     VALUES 
-    (N'Admissions Open for Academic Year 2026-27 (Pre-Primary to Class X)', 
+    (N'Admissions Open for Academic Year 2026-27 (Nursery to Class XII)', 
      N'Registrations are invited for Pre-Primary (Nursery, LKG, UKG) and Grades I to X with integrated competitive foundation.', 
      N'<p>Chetan Public School, Akshay Nagar, Hubballi announces the opening of admissions for the academic session 2026-27. We offer a progressive CBSE curriculum enriched with Tata ClassEdge smart classrooms, modern STEM laboratories, British Council library resources, and foundational training for NTSE and IIT-JEE starting from junior high school.</p><p>Interested parents are requested to visit the school office or submit the online enquiry form on our official website.</p>', 
      'Announcement', GETDATE(), 1, 1),
@@ -353,10 +353,17 @@ BEGIN
     VALUES 
     (N'Admissions Open for Academic Year 2026-27!', 
      N'https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=800&q=80', 
-     N'Registrations are open for Pre-Primary to Class X. Download the application package or fill the admission form via Google Drive.', 
+     N'Registrations are open for Nursery to Class XII. Download the application package or fill the admission form via Google Drive.', 
      N'https://drive.google.com/', 
      N'Access Admission Form', 
      1);
+END
+GO
+
+IF NOT EXISTS (SELECT 1 FROM [dbo].[SiteSettings] WHERE [SettingKey] = N'AcademicSession')
+BEGIN
+    INSERT INTO [dbo].[SiteSettings] ([SettingKey], [SettingValue], [Description])
+    VALUES (N'AcademicSession', N'2026-27', N'Active Academic Session / Admission Year');
 END
 GO
 

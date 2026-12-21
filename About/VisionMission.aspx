@@ -138,7 +138,7 @@
                 </div>
 
                 <div class="card border-0 shadow-sm rounded-4 bg-primary text-white p-4">
-                    <h5 class="fw-bold text-warning mb-2">Admissions 2026-27</h5>
+                    <h5 class="fw-bold text-warning mb-2">Admissions <%: Chetancbsewebsite.BLL.SiteSettingsService.GetAcademicSession() %></h5>
                     <p class="small text-white-50 mb-3">Join an academic institution that shapes character, intellect, and leadership.</p>
                     <a id="lnkSidebarAdmission" runat="server" target="_blank" class="btn btn-warning fw-bold text-dark w-100">
                         <i class="bi bi-box-arrow-up-right me-1"></i> Apply Online

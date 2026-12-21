@@ -313,7 +313,7 @@
                     <div class="d-flex flex-wrap gap-3 mb-5">
                         <a id="lnkHeroAdmission" runat="server" target="_blank" class="c3-btn-bounce">
                             <i class="bi bi-stars fs-5"></i>
-                            <span>Enroll for 2026-27 (ERP)</span>
+                            <span>Enroll for <%: Chetancbsewebsite.BLL.SiteSettingsService.GetAcademicSession() %> (ERP)</span>
                         </a>
                         <a href="~/StudentLife/Activities.aspx" runat="server" class="c3-btn-outline">
                             <i class="bi bi-palette fs-5"></i>
@@ -463,7 +463,7 @@
                     <div class="card h-100 border-0 p-4 rounded-4 shadow-sm" style="border-top: 5px solid var(--c3-coral) !important;">
                         <span class="badge bg-danger text-white align-self-start fw-bold mb-3 px-3 py-1">STAGE 4</span>
                         <h4 class="fw-bold text-dark c3-font-heading">Future Leaders</h4>
-                        <div class="text-muted small mb-2 fw-semibold">Classes IX & X</div>
+                        <div class="text-muted small mb-2 fw-semibold">Classes IX to XII</div>
                         <p class="small text-muted mb-0">CBSE board excellence, IIT/NEET foundation with Chetan PU Science College, and career mentorship.</p>
                     </div>
                 </div>
@@ -585,10 +585,10 @@
     <!-- 6. HIGH CONVERTING ADMISSIONS RIBBON (Dynamic ERP / Drive Link) -->
     <section class="py-5 text-white text-center" style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0d9488 100%);">
         <div class="container py-4">
-            <span class="badge bg-warning text-dark px-3 py-2 fw-bold text-uppercase mb-3">Academic Session 2026-27</span>
+            <span class="badge bg-warning text-dark px-3 py-2 fw-bold text-uppercase mb-3">Academic Session <%: Chetancbsewebsite.BLL.SiteSettingsService.GetAcademicSession() %></span>
             <h2 class="display-6 fw-bold c3-font-heading mb-3">Give Your Child the Foundation They Deserve</h2>
             <p class="lead text-light opacity-90 max-w-700 mx-auto mb-4">
-                Admissions are open from Kindergarten to Class X. Download the complete prospectus and apply through our integrated ERP portal.
+                Admissions are open from Nursery to Class XII. Download the complete prospectus and apply through our integrated ERP portal.
             </p>
             <div class="d-flex flex-wrap justify-content-center gap-3">
                 <a id="lnkBottomAdmission" runat="server" target="_blank" class="c3-btn-bounce px-5 py-3">

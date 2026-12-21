@@ -431,7 +431,7 @@
                     <div class="d-flex flex-wrap gap-3 mb-5">
                         <a id="lnkHeroAdmission" runat="server" target="_blank" class="c1-btn-cyber">
                             <i class="bi bi-pencil-square fs-5"></i>
-                            <span>Enroll for 2026-27 (ERP Link)</span>
+                            <span>Enroll for <%: Chetancbsewebsite.BLL.SiteSettingsService.GetAcademicSession() %> (ERP Link)</span>
                         </a>
                         <a href="~/Campus/Facilities.aspx" runat="server" class="c1-btn-glass">
                             <i class="bi bi-play-circle fs-5"></i>
@@ -741,10 +741,10 @@
     <section class="py-5">
         <div class="container">
             <div class="c1-cta-box" data-aos="zoom-in">
-                <span class="badge bg-warning text-dark px-3 py-2 fw-bold text-uppercase mb-3" style="letter-spacing: 1px;">Admissions Open 2026-27</span>
+                <span class="badge bg-warning text-dark px-3 py-2 fw-bold text-uppercase mb-3" style="letter-spacing: 1px;">Admissions Open <%: Chetancbsewebsite.BLL.SiteSettingsService.GetAcademicSession() %></span>
                 <h2 class="display-5 fw-bold text-white c1-font-display mb-3">Begin Your Child's Journey at Chetan Public School</h2>
                 <p class="lead text-light opacity-75 max-w-700 mx-auto mb-4">
-                    Kindergarten to Class X applications are processed seamlessly through our school ERP and Google Drive portal.
+                    Nursery to Class XII applications are processed seamlessly through our school ERP and Google Drive portal.
                 </p>
                 <div class="d-flex flex-wrap justify-content-center gap-3">
                     <a id="lnkBottomAdmission" runat="server" target="_blank" class="c1-btn-cyber px-5 py-3">

@@ -30,7 +30,7 @@
                 </p>
 
                 <p class="text-secondary">
-                    Established with the profound conviction that quality education is the bedrock of individual and societal transformation, Chetan Public School provides an intellectually stimulating, emotionally secure, and morally upright learning environment from Pre-Primary (Nursery, LKG, UKG) up to Secondary School (Class X).
+                    Established with the profound conviction that quality education is the bedrock of individual and societal transformation, Chetan Public School provides an intellectually stimulating, emotionally secure, and morally upright learning environment from Nursery to Class XII.
                 </p>
 
                 <div class="card border-0 bg-light rounded-4 p-4 my-4 border-start border-4 border-warning shadow-sm">

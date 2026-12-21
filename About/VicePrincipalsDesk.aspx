@@ -80,7 +80,7 @@
 
                     <ul class="text-secondary mb-4">
                         <li class="mb-2"><strong>Discipline as a Foundational Value:</strong> We give prime importance to making self-discipline a core personal value, encouraging students to develop accountability, focus, and empathy.</li>
-                        <li class="mb-2"><strong>Well-Planned Academic Schedule:</strong> Our structured curriculum pacing and continuous assessments ensure steady progress and deep conceptual clarity from primary classes to Grade 10.</li>
+                        <li class="mb-2"><strong>Well-Planned Academic Schedule:</strong> Our structured curriculum pacing and continuous assessments ensure steady progress and deep conceptual clarity from Nursery to Class XII.</li>
                         <li class="mb-2"><strong>The House System:</strong> Through our four vibrant houses—<em>Ganga, Yamuna, Kaveri, and Godavari</em>—students imbibe leadership, camaraderie, healthy competition, and mutual respect.</li>
                         <li class="mb-2"><strong>Inter & Intra-School Arenas:</strong> Regular debates, science exhibitions, cultural festivals, and athletic tournaments provide platforms for every learner to shine.</li>
                     </ul>
@@ -138,7 +138,7 @@
 
                 <div class="card border-0 shadow-sm rounded-4 bg-primary text-white p-4">
                     <h5 class="fw-bold text-warning mb-2">Apply for Admission</h5>
-                    <p class="small text-white-50 mb-3">Admissions are open for the 2026-27 academic session from Pre-Primary to Class X.</p>
+                    <p class="small text-white-50 mb-3">Admissions are open for the <%: Chetancbsewebsite.BLL.SiteSettingsService.GetAcademicSession() %> academic session from Nursery to Class XII.</p>
                     <a id="lnkSidebarAdmission" runat="server" target="_blank" class="btn btn-warning fw-bold text-dark w-100">
                         <i class="bi bi-box-arrow-up-right me-1"></i> Online Admission Form
                     </a>

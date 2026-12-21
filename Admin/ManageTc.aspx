@@ -56,7 +56,9 @@
             <div class="col-md-4">
                 <label class="form-label fw-semibold small">Class Left <span class="text-danger">*</span></label>
                 <asp:DropDownList ID="ddlClassLeaving" runat="server" CssClass="form-select">
-                    <asp:ListItem Text="Class X" Value="Class X" Selected="True"></asp:ListItem>
+                    <asp:ListItem Text="Class XII" Value="Class XII" Selected="True"></asp:ListItem>
+                    <asp:ListItem Text="Class XI" Value="Class XI"></asp:ListItem>
+                    <asp:ListItem Text="Class X" Value="Class X"></asp:ListItem>
                     <asp:ListItem Text="Class IX" Value="Class IX"></asp:ListItem>
                     <asp:ListItem Text="Class VIII" Value="Class VIII"></asp:ListItem>
                     <asp:ListItem Text="Class VII" Value="Class VII"></asp:ListItem>

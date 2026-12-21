@@ -46,6 +46,23 @@ namespace Chetancbsewebsite.BLL
             return string.IsNullOrWhiteSpace(link) ? "https://drive.google.com/" : link;
         }
 
+        public static string GetAcademicSession()
+        {
+            string session = GetSetting("AcademicSession", "2026-27");
+            return string.IsNullOrWhiteSpace(session) ? "2026-27" : session.Trim();
+        }
+
+        public static bool UpdateAcademicSession(string session)
+        {
+            if (string.IsNullOrWhiteSpace(session)) return false;
+            string cleaned = session.Trim();
+            if (!System.Text.RegularExpressions.Regex.IsMatch(cleaned, @"^\d{4}-\d{2,4}$"))
+            {
+                return false;
+            }
+            return UpdateSetting("AcademicSession", cleaned, "Active Academic Session / Admission Year");
+        }
+
         public static DataRow GetActivePopup()
         {
             try
