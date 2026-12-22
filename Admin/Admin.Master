@@ -76,6 +76,16 @@
                             <i class="bi bi-chat-heart me-2 text-danger"></i> Parent Testimonials
                         </a>
                     </li>
+                    <li>
+                        <a href="~/Admin/ManageBooks.aspx" runat="server" class="nav-link">
+                            <i class="bi bi-book me-2 text-warning"></i> Book List
+                        </a>
+                    </li>
+                    <li>
+                        <a href="~/Admin/ManageSubjectStaff.aspx" runat="server" class="nav-link">
+                            <i class="bi bi-diagram-3 me-2 text-info"></i> Subject-wise Staff
+                        </a>
+                    </li>
                     <li class="mt-3">
                         <hr class="border-secondary my-2">
                     </li>

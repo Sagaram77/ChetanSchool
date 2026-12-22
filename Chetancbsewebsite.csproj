@@ -69,6 +69,7 @@
   <ItemGroup>
     <Content Include="Web.config" />
     <Content Include="Assets\css\style.css" />
+    <Content Include="Assets\fonts\square721-bt-roman.ttf" />
     <Content Include="Assets\css\modern-concepts.css" />
     <Content Include="Assets\images\logo.png" />
     <Content Include="Assets\images\logo.jpg" />
@@ -90,6 +91,8 @@
     <Content Include="Admin\ManageStaff.aspx" />
     <Content Include="Admin\ManageDisclosures.aspx" />
     <Content Include="Admin\ManageTestimonials.aspx" />
+    <Content Include="Admin\ManageBooks.aspx" />
+    <Content Include="Admin\ManageSubjectStaff.aspx" />
     <Content Include="Admin\ManageContact.aspx" />
     <Content Include="Admin\ChangePassword.aspx" />
     <Content Include="About\AboutUs.aspx" />
@@ -103,6 +106,7 @@
     <Content Include="Academics\Faculty.aspx" />
     <Content Include="Academics\AcademicCalendar.aspx" />
     <Content Include="Academics\BooksList.aspx" />
+    <Content Include="Academics\SubjectStaffList.aspx" />
     <Content Include="Campus\Facilities.aspx" />
     <Content Include="Campus\Laboratories.aspx" />
     <Content Include="Campus\Library.aspx" />
@@ -138,6 +142,8 @@
     <Compile Include="BLL\ContactService.cs" />
     <Compile Include="BLL\FacilityService.cs" />
     <Compile Include="BLL\CarouselService.cs" />
+    <Compile Include="BLL\BookListService.cs" />
+    <Compile Include="BLL\SubjectStaffService.cs" />
     <Compile Include="MasterPages\Site.Master.cs">
       <DependentUpon>Site.Master</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
@@ -243,6 +249,20 @@
     <Compile Include="Admin\ManageTestimonials.aspx.designer.cs">
       <DependentUpon>ManageTestimonials.aspx</DependentUpon>
     </Compile>
+    <Compile Include="Admin\ManageBooks.aspx.cs">
+      <DependentUpon>ManageBooks.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\ManageBooks.aspx.designer.cs">
+      <DependentUpon>ManageBooks.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\ManageSubjectStaff.aspx.cs">
+      <DependentUpon>ManageSubjectStaff.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\ManageSubjectStaff.aspx.designer.cs">
+      <DependentUpon>ManageSubjectStaff.aspx</DependentUpon>
+    </Compile>
     <Compile Include="Admin\ManageContact.aspx.cs">
       <DependentUpon>ManageContact.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
@@ -333,6 +353,13 @@
     </Compile>
     <Compile Include="Academics\BooksList.aspx.designer.cs">
       <DependentUpon>BooksList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Academics\SubjectStaffList.aspx.cs">
+      <DependentUpon>SubjectStaffList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Academics\SubjectStaffList.aspx.designer.cs">
+      <DependentUpon>SubjectStaffList.aspx</DependentUpon>
     </Compile>
     <Compile Include="Campus\Facilities.aspx.cs">
       <DependentUpon>Facilities.aspx</DependentUpon>

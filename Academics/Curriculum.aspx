@@ -58,7 +58,7 @@
                     <div class="accordion-item border-0 border-bottom">
                         <h2 class="accordion-header" id="headingTwo">
                             <button class="accordion-button collapsed fw-bold text-primary" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
-                                <i class="bi bi-book-half text-warning me-2"></i> Primary Wing (Classes I – V)
+                                <i class="bi bi-book-half text-warning me-2"></i> Primary Wing (Classes I - V)
                             </button>
                         </h2>
                         <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#curriculumAccordion">
@@ -79,7 +79,7 @@
                     <div class="accordion-item border-0 border-bottom">
                         <h2 class="accordion-header" id="headingThree">
                             <button class="accordion-button collapsed fw-bold text-primary" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
-                                <i class="bi bi-diagram-3 text-warning me-2"></i> Middle Wing (Classes VI – VIII)
+                                <i class="bi bi-diagram-3 text-warning me-2"></i> Middle Wing (Classes VI - VIII)
                             </button>
                         </h2>
                         <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#curriculumAccordion">
@@ -100,7 +100,7 @@
                     <div class="accordion-item border-0">
                         <h2 class="accordion-header" id="headingFour">
                             <button class="accordion-button collapsed fw-bold text-primary" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
-                                <i class="bi bi-mortarboard-fill text-warning me-2"></i> Secondary &amp; Senior Secondary Wing (Classes IX to XII)
+                                <i class="bi bi-mortarboard-fill text-warning me-2"></i> Secondary &amp; Senior Secondary Wing (Classes IX - XII)
                             </button>
                         </h2>
                         <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#curriculumAccordion">

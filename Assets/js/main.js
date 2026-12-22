@@ -3,22 +3,30 @@
  */
 
 document.addEventListener('DOMContentLoaded', function () {
-    // 1. Highlight Active Nav Link based on Current Page URL
+    // 1. Highlight Active Nav Link based on Exact Current Page Path
     try {
-        const currentPath = window.location.pathname.toLowerCase();
+        const currentPath = window.location.pathname.toLowerCase().replace(/\/+$/, '') || '/';
         const navLinks = document.querySelectorAll('.main-navbar .nav-link, .main-navbar .dropdown-item');
 
+        navLinks.forEach(link => link.classList.remove('active'));
+
         navLinks.forEach(link => {
-            const href = link.getAttribute('href');
-            if (href) {
-                const cleanHref = href.toLowerCase().replace('~/', '/');
-                if (currentPath.endsWith(cleanHref) && cleanHref !== '/' && cleanHref !== '/default.aspx') {
-                    link.classList.add('active');
-                    const parentDropdown = link.closest('.dropdown');
-                    if (parentDropdown) {
-                        const toggle = parentDropdown.querySelector('.dropdown-toggle');
-                        if (toggle) toggle.classList.add('active');
-                    }
+            const rawHref = link.getAttribute('href');
+            if (!rawHref || rawHref === '#' || rawHref.startsWith('javascript:')) return;
+
+            const resolvedUrl = new URL(link.href, window.location.origin);
+            if (resolvedUrl.origin !== window.location.origin) return;
+
+            const linkPath = resolvedUrl.pathname.toLowerCase().replace(/\/+$/, '') || '/';
+            const isHomeMatch = (currentPath === '/' && linkPath === '/default.aspx') ||
+                                (currentPath === '/default.aspx' && linkPath === '/');
+
+            if (linkPath === currentPath || isHomeMatch) {
+                link.classList.add('active');
+                const parentDropdown = link.closest('.dropdown');
+                if (parentDropdown) {
+                    const toggle = parentDropdown.querySelector('.dropdown-toggle');
+                    if (toggle) toggle.classList.add('active');
                 }
             }
         });

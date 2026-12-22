@@ -114,9 +114,21 @@
 
         /* ---------------- Hero Right-Side Responsive Carousel ---------------- */
         .c3-hero {
-            padding: clamp(22px, 2.8vw, 54px) 0 clamp(26px, 3.2vw, 62px);
+            padding: clamp(16px, 1.8vw, 28px) 0 clamp(20px, 2.2vw, 34px);
             overflow-x: hidden;
             overflow-x: clip;
+        }
+
+        @media (min-width: 1200px) {
+            .c3-hero .container {
+                max-width: min(95vw, 1520px);
+            }
+        }
+
+        @media (min-width: 1680px) {
+            .c3-hero .container {
+                max-width: min(94vw, 1780px);
+            }
         }
 
         .c3-hero-title {
@@ -145,15 +157,17 @@
         }
 
         .c3-cta-primary {
-            background: linear-gradient(135deg, var(--c3-coral) 0%, #f59e0b 100%);
+            background: linear-gradient(135deg, #E76F51 0%, #F4845F 100%);
             color: #ffffff !important;
-            border: 1.5px solid rgba(255, 255, 255, 0.2);
+            border: 1.5px solid rgba(255, 255, 255, 0.25);
+            box-shadow: 0 8px 24px rgba(231, 111, 81, 0.42);
         }
 
         .c3-cta-primary:hover,
         .c3-cta-primary:focus-visible {
+            background: linear-gradient(135deg, #D95E40 0%, #E76F51 100%);
             transform: translateY(-2px);
-            box-shadow: 0 12px 28px rgba(255, 107, 107, 0.45);
+            box-shadow: 0 12px 30px rgba(231, 111, 81, 0.55);
             color: #ffffff !important;
         }
 
@@ -195,7 +209,7 @@
         .cps-hero-slide {
             position: relative;
             width: 100%;
-            height: clamp(260px, 44vh, 520px);
+            height: clamp(300px, 51vh, 540px);
             overflow: hidden;
             background: #0f172a;
         }
@@ -229,20 +243,23 @@
             width: 44px;
             height: 44px;
             border-radius: 50%;
-            border: none;
-            background: rgba(15, 23, 42, 0.28);
-            color: rgba(255, 255, 255, 0.92);
+            border: 1px solid rgba(255, 255, 255, 0.35);
+            background: rgba(29, 53, 87, 0.56);
+            backdrop-filter: blur(6px);
+            -webkit-backdrop-filter: blur(6px);
+            color: #ffffff;
             display: flex;
             align-items: center;
             justify-content: center;
             font-size: 1.5rem;
             cursor: pointer;
-            transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+            transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
         }
 
         .cps-hero-nav:hover,
         .cps-hero-nav:focus-visible {
-            background: rgba(15, 23, 42, 0.65);
+            background: #E76F51;
+            border-color: #E76F51;
             color: #ffffff;
             transform: translateY(-50%) scale(1.08);
             outline: 2px solid #ffd166;
@@ -509,8 +526,8 @@
 
         .c3-testimonial-nav:hover,
         .c3-testimonial-nav:focus-visible {
-            background: var(--c3-coral);
-            border-color: var(--c3-coral);
+            background: #E76F51;
+            border-color: #E76F51;
             color: #ffffff;
             transform: scale(1.06);
             outline: 2px solid #ffd166;
@@ -538,7 +555,7 @@
 
         .c3-testimonial-dots button.active {
             width: 26px;
-            background: var(--c3-coral);
+            background: #E76F51;
         }
 
         @media (max-width: 991.98px) {
@@ -609,6 +626,104 @@
             transform: translateY(-2px);
             box-shadow: 0 12px 28px rgba(0, 0, 0, 0.32);
         }
+
+        /* ---------------- Popup Notice Modal Single-Line Footer ---------------- */
+        .cps-modal-footer-row {
+            display: flex;
+            flex-wrap: nowrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: clamp(6px, 1.5vw, 12px);
+            padding-top: clamp(10px, 2vw, 14px);
+            border-top: 1px solid #e2e8f0;
+            width: 100%;
+            min-width: 0;
+        }
+
+        .cps-modal-bulletin {
+            display: inline-flex;
+            align-items: center;
+            gap: clamp(4px, 0.8vw, 6px);
+            font-size: clamp(0.56rem, 2.3vw, 0.82rem);
+            font-weight: 600;
+            padding: clamp(4px, 1vw, 7px) clamp(7px, 1.6vw, 14px);
+            border-radius: 50px;
+            background: #f8fafc;
+            color: #475569;
+            border: 1px solid #e2e8f0;
+            white-space: nowrap;
+            flex: 0 1 auto;
+            min-width: 0;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .cps-modal-bulletin .bi {
+            font-size: clamp(0.62rem, 2.3vw, 0.85rem);
+            flex-shrink: 0;
+        }
+
+        .cps-modal-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: clamp(4px, 0.9vw, 7px);
+            font-size: clamp(0.62rem, 2.45vw, 0.9rem);
+            font-weight: 700;
+            padding: clamp(5px, 1.2vw, 8px) clamp(9px, 2vw, 16px);
+            border-radius: 50px;
+            background: linear-gradient(135deg, #E76F51 0%, #F4845F 100%);
+            color: #ffffff !important;
+            text-decoration: none !important;
+            white-space: nowrap;
+            flex-shrink: 0;
+            box-shadow: 0 6px 16px rgba(231, 111, 81, 0.35);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .cps-modal-cta:hover,
+        .cps-modal-cta:focus-visible {
+            transform: translateY(-1px);
+            box-shadow: 0 8px 20px rgba(231, 111, 81, 0.48);
+            color: #ffffff !important;
+        }
+
+        .cps-modal-cta .bi {
+            font-size: clamp(0.68rem, 2.5vw, 0.95rem);
+            flex-shrink: 0;
+        }
+
+        /* ---------------- Popup Notice Modal Header (Theme 6) ---------------- */
+        .cps-modal-header {
+            background: linear-gradient(135deg, var(--theme-heading) 0%, var(--theme-subheading-bg) 100%);
+            border-bottom: 3px solid var(--theme-accent);
+            padding: clamp(10px, 2vw, 16px) clamp(14px, 2.5vw, 22px);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .cps-modal-title {
+            color: var(--theme-subheading-text);
+            font-size: clamp(0.95rem, 2.5vw, 1.28rem);
+            font-weight: 700;
+            line-height: 1.25;
+            margin: 0;
+            display: flex;
+            align-items: center;
+            gap: clamp(6px, 1.4vw, 10px);
+            min-width: 0;
+        }
+
+        .cps-modal-title .bi-megaphone-fill {
+            color: var(--theme-accent);
+            font-size: clamp(1rem, 2.6vw, 1.35rem);
+            flex-shrink: 0;
+        }
+
+        .cps-modal-header .btn-close {
+            flex-shrink: 0;
+        }
     </style>
 </asp:Content>
 
@@ -616,7 +731,7 @@
     <!-- 1. HERO SECTION: Vibrant, Child-Centric & Engaging -->
     <section class="c3-hero">
         <div class="container position-relative" style="z-index: 2;">
-            <div class="row align-items-center g-4 g-lg-5">
+            <div class="row align-items-center g-3 g-lg-4">
                 <!-- Left: Headline & Call to Action -->
                 <div class="col-lg-5" data-aos="fade-right">
                     <div class="c3-hero-stickers mb-3">
@@ -950,29 +1065,28 @@
         <div class="modal fade" id="schoolNoticeModal" tabindex="-1" aria-labelledby="schoolNoticeModalLabel" aria-hidden="true">
             <div class="modal-dialog modal-dialog-centered modal-lg">
                 <div class="modal-content border-0 shadow-lg rounded-4 overflow-hidden">
-                    <div class="modal-header border-0 py-3 text-white" style="background: #0f172a;">
-                        <h5 class="modal-title fw-bold text-white c3-font-heading" id="schoolNoticeModalLabel">
-                            <i class="bi bi-megaphone-fill text-warning me-2"></i>
-                            <asp:Literal ID="litModalTitle" runat="server" />
+                    <div class="modal-header cps-modal-header">
+                        <h5 class="modal-title cps-modal-title c3-font-heading" id="schoolNoticeModalLabel">
+                            <i class="bi bi-megaphone-fill" aria-hidden="true"></i>
+                            <span><asp:Literal ID="litModalTitle" runat="server" /></span>
                         </h5>
                         <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
                     </div>
                     <div class="modal-body p-0 text-center">
-                        <asp:Image ID="imgModalPhoto" runat="server" CssClass="img-fluid w-100" Style="max-height: 480px; object-fit: contain; background-color: #0f172a;" />
-                        <div class="p-4 text-start">
+                        <asp:Image ID="imgModalPhoto" runat="server" CssClass="img-fluid w-100" Style="max-height: 480px; object-fit: contain; background-color: #1D3557;" />
+                        <div class="p-2 pb-3 text-start">
                             <p class="lead fs-6 mb-3 text-dark">
                                 <asp:Literal ID="litModalDescription" runat="server" />
                             </p>
-                            <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 pt-3 border-top">
-                                <span class="badge bg-light text-muted border py-2 px-3">
-                                    <i class="bi bi-info-circle me-1"></i>Chetan Public School Official Bulletin
+                            <div class="cps-modal-footer-row">
+                                <span class="cps-modal-bulletin">
+                                    <i class="bi bi-info-circle"></i>
+                                    <span>Chetan Public School Official Bulletin</span>
                                 </span>
-                                <div>
-                                    <asp:HyperLink ID="lnkModalAction" runat="server" Target="_blank" CssClass="c3-btn-bounce py-2 px-3 fs-6">
-                                        <i class="bi bi-arrow-up-right-circle me-1"></i>
-                                        <asp:Literal ID="litModalActionText" runat="server" Text="Learn More" />
-                                    </asp:HyperLink>
-                                </div>
+                                <asp:HyperLink ID="lnkModalAction" runat="server" Target="_blank" CssClass="cps-modal-cta">
+                                    <i class="bi bi-arrow-up-right-circle"></i>
+                                    <asp:Literal ID="litModalActionText" runat="server" Text="Learn More" />
+                                </asp:HyperLink>
                             </div>
                         </div>
                     </div>

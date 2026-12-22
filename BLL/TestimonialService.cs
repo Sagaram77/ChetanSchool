@@ -29,9 +29,21 @@ namespace Chetancbsewebsite.BLL
 
         public static int AddTestimonial(string parentName, string childClass, int rating, string testimonialText, string photoUrl, int displayOrder, bool isActive)
         {
-            string query = @"INSERT INTO ParentTestimonials (ParentName, ChildClass, Rating, TestimonialText, PhotoUrl, DisplayOrder, IsActive, CreatedDate)
-                             VALUES (@ParentName, @ChildClass, @Rating, @TestimonialText, @PhotoUrl, @DisplayOrder, @IsActive, GETDATE());
-                             SELECT SCOPE_IDENTITY();";
+            string query = @"
+                IF COLUMNPROPERTY(OBJECT_ID('dbo.ParentTestimonials'), 'TestimonialId', 'IsIdentity') = 1
+                BEGIN
+                    INSERT INTO ParentTestimonials (ParentName, ChildClass, Rating, TestimonialText, PhotoUrl, DisplayOrder, IsActive, CreatedDate)
+                    VALUES (@ParentName, @ChildClass, @Rating, @TestimonialText, @PhotoUrl, @DisplayOrder, @IsActive, GETDATE());
+                    SELECT CAST(SCOPE_IDENTITY() AS INT);
+                END
+                ELSE
+                BEGIN
+                    DECLARE @NextId INT;
+                    SELECT @NextId = ISNULL(MAX(TestimonialId), 0) + 1 FROM ParentTestimonials WITH (UPDLOCK, HOLDLOCK);
+                    INSERT INTO ParentTestimonials (TestimonialId, ParentName, ChildClass, Rating, TestimonialText, PhotoUrl, DisplayOrder, IsActive, CreatedDate)
+                    VALUES (@NextId, @ParentName, @ChildClass, @Rating, @TestimonialText, @PhotoUrl, @DisplayOrder, @IsActive, GETDATE());
+                    SELECT @NextId;
+                END";
 
             object result = DbHelper.ExecuteScalar(query, CommandType.Text,
                 DbHelper.CreateParameter("@ParentName", SqlDbType.NVarChar, parentName, 150),
@@ -42,7 +54,7 @@ namespace Chetancbsewebsite.BLL
                 DbHelper.CreateParameter("@DisplayOrder", SqlDbType.Int, displayOrder),
                 DbHelper.CreateParameter("@IsActive", SqlDbType.Bit, isActive));
 
-            return Convert.ToInt32(result);
+            return (result != null && result != DBNull.Value) ? Convert.ToInt32(result) : 0;
         }
 
         public static bool UpdateTestimonial(int testimonialId, string parentName, string childClass, int rating, string testimonialText, string photoUrl, int displayOrder, bool isActive)

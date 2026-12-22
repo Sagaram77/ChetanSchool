@@ -1,4 +1,4 @@
-<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.Master.cs" Inherits="Chetancbsewebsite.MasterPages.Site" %>
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.Master.cs" Inherits="Chetancbsewebsite.MasterPages.Site" %>
 
 <!DOCTYPE html>
 <html lang="en">
@@ -147,6 +147,7 @@
                                 <li><a class="dropdown-item" href="~/Academics/Curriculum.aspx" runat="server"><i class="bi bi-journal-bookmark me-2"></i>CBSE Curriculum</a></li>
                                 <li><a class="dropdown-item" href="~/Academics/CompetitiveCoaching.aspx" runat="server"><i class="bi bi-award me-2"></i>IIT-JEE & NTSE Foundation</a></li>
                                 <li><a class="dropdown-item" href="~/Academics/Faculty.aspx" runat="server"><i class="bi bi-person-lines-fill me-2"></i>Faculty & Staff Directory</a></li>
+                                <li><a class="dropdown-item" href="~/Academics/SubjectStaffList.aspx" runat="server"><i class="bi bi-diagram-3 me-2"></i>Subject-wise Staff List</a></li>
                                 <li><a class="dropdown-item" href="~/Academics/AcademicCalendar.aspx" runat="server"><i class="bi bi-calendar-event me-2"></i>Academic Calendar</a></li>
                                 <li><a class="dropdown-item" href="~/Academics/BooksList.aspx" runat="server"><i class="bi bi-book me-2"></i>Prescribed Book List</a></li>
                             </ul>
@@ -319,14 +320,9 @@
             </div>
 
             <div class="footer-bottom">
-                <div class="container d-flex flex-wrap justify-content-between align-items-center">
-                    <div>
-                        &copy; <%: DateTime.Now.Year %> Chetan Public School, Hubballi. All rights reserved.
-                   
-                    </div>
-                    <div class="mt-2 mt-md-0">
-                        <span class="me-3">CBSE Affiliation No: 831020</span>
-                        <a href="~/Admin/Login.aspx" runat="server" class="text-secondary text-decoration-none"><i class="bi bi-shield-lock me-1"></i>Administrative Portal</a>
+                <div class="container d-flex justify-content-center align-items-center text-center">
+                    <div class="footer-credit">
+                        <span>Designed &amp; Developed by </span><a href="https://www.aargees.com/" target="_blank" rel="noopener noreferrer" class="aargees-brand-link" aria-label="AarGees Business Solutions (opens in new tab)">Aar<span>Gees</span></a>
                     </div>
                 </div>
             </div>
