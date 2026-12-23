@@ -67,13 +67,30 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
+    <Content Include="Uploads\Disclosures\placeholder.txt" />
+    <Content Include="Uploads\Gallery\placeholder.txt" />
+    <Content Include="Uploads\News\placeholder.txt" />
+    <Content Include="Uploads\Popups\placeholder.txt" />
+    <Content Include="Uploads\Popups\popup_20261105194918.jpeg" />
+    <Content Include="Uploads\Popups\popup_20261106123314.jpeg" />
+    <Content Include="Uploads\Staff\placeholder.txt" />
+    <Content Include="Uploads\Staff\staff_20261106123916.jpg" />
+    <Content Include="Uploads\Staff\staff_20261106123928.jpg" />
+    <Content Include="Uploads\TC\placeholder.txt" />
     <Content Include="Web.config" />
     <Content Include="Assets\css\style.css" />
+    <Content Include="Assets\css\style.min.css" />
     <Content Include="Assets\fonts\square721-bt-roman.ttf" />
     <Content Include="Assets\css\modern-concepts.css" />
+    <Content Include="Assets\css\modern-concepts.min.css" />
+    <Content Include="Assets\css\home.css" />
+    <Content Include="Assets\css\home.min.css" />
     <Content Include="Assets\images\logo.png" />
     <Content Include="Assets\images\logo.jpg" />
     <Content Include="Assets\js\main.js" />
+    <Content Include="Assets\js\main.min.js" />
+    <Content Include="Assets\js\home.js" />
+    <Content Include="Assets\js\home.min.js" />
     <Content Include="Database\ChetanSchool_Schema_Seed.sql" />
     <Content Include="Database\Update_Database_Schema.sql" />
     <Content Include="MasterPages\Site.Master" />
@@ -93,6 +110,8 @@
     <Content Include="Admin\ManageTestimonials.aspx" />
     <Content Include="Admin\ManageBooks.aspx" />
     <Content Include="Admin\ManageSubjectStaff.aspx" />
+    <Content Include="Admin\ManageAcademicCalendar.aspx" />
+    <Content Include="Admin\ManageSchoolStrength.aspx" />
     <Content Include="Admin\ManageContact.aspx" />
     <Content Include="Admin\ChangePassword.aspx" />
     <Content Include="About\AboutUs.aspx" />
@@ -120,6 +139,7 @@
     <Content Include="Disclosures\MandatoryDisclosure.aspx" />
     <Content Include="Admissions\AdmissionProcedure.aspx" />
     <Content Include="Admissions\FeeStructure.aspx" />
+    <Content Include="Admissions\SchoolStrength.aspx" />
     <Content Include="Contact\ContactUs.aspx" />
     <Content Include="News\NewsEvents.aspx" />
     <Content Include="News\NewsDetail.aspx" />
@@ -144,6 +164,8 @@
     <Compile Include="BLL\CarouselService.cs" />
     <Compile Include="BLL\BookListService.cs" />
     <Compile Include="BLL\SubjectStaffService.cs" />
+    <Compile Include="BLL\AcademicCalendarService.cs" />
+    <Compile Include="BLL\SchoolStrengthService.cs" />
     <Compile Include="MasterPages\Site.Master.cs">
       <DependentUpon>Site.Master</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
@@ -262,6 +284,20 @@
     </Compile>
     <Compile Include="Admin\ManageSubjectStaff.aspx.designer.cs">
       <DependentUpon>ManageSubjectStaff.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\ManageAcademicCalendar.aspx.cs">
+      <DependentUpon>ManageAcademicCalendar.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\ManageAcademicCalendar.aspx.designer.cs">
+      <DependentUpon>ManageAcademicCalendar.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\ManageSchoolStrength.aspx.cs">
+      <DependentUpon>ManageSchoolStrength.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\ManageSchoolStrength.aspx.designer.cs">
+      <DependentUpon>ManageSchoolStrength.aspx</DependentUpon>
     </Compile>
     <Compile Include="Admin\ManageContact.aspx.cs">
       <DependentUpon>ManageContact.aspx</DependentUpon>
@@ -451,6 +487,13 @@
     </Compile>
     <Compile Include="Admissions\FeeStructure.aspx.designer.cs">
       <DependentUpon>FeeStructure.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admissions\SchoolStrength.aspx.cs">
+      <DependentUpon>SchoolStrength.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admissions\SchoolStrength.aspx.designer.cs">
+      <DependentUpon>SchoolStrength.aspx</DependentUpon>
     </Compile>
     <Compile Include="Contact\ContactUs.aspx.cs">
       <DependentUpon>ContactUs.aspx</DependentUpon>

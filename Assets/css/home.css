@@ -1,0 +1,722 @@
+﻿/* ---------------- Concept 3: The Vibrant Playground of Curiosity ---------------- */
+        :root {
+            --c3-teal: #00b4d8;
+            --c3-mint: #06d6a0;
+            --c3-coral: #ff6b6b;
+            --c3-yellow: #ffd166;
+            --c3-purple: #8338ec;
+            --c3-dark: #0f172a;
+            --c3-bg: #f8fafc;
+        }
+
+        /* ---------------- Playful Creative Hero ---------------- */
+        .c3-hero {
+            background: radial-gradient(circle at 90% 10%, rgba(255, 209, 102, 0.2) 0%, transparent 40%), radial-gradient(circle at 10% 80%, rgba(6, 214, 160, 0.15) 0%, transparent 40%), linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0d9488 100%);
+            color: #ffffff;
+            padding: 85px 0 115px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .c3-sticker {
+            display: inline-flex;
+            align-items: center;
+            gap: clamp(4px, 1.2vw, 8px);
+            padding: clamp(5px, 1.3vw, 8px) clamp(10px, 2.4vw, 18px);
+            border-radius: 50px;
+            font-size: clamp(0.66rem, 2.2vw, 0.86rem);
+            font-weight: 700;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+            transition: transform 0.3s ease;
+        }
+
+        .c3-sticker-coral {
+            background: var(--c3-coral);
+            color: #ffffff;
+        }
+
+        .c3-sticker-mint {
+            background: var(--c3-mint);
+            color: #0f172a;
+        }
+
+        .c3-sticker-yellow {
+            background: var(--c3-yellow);
+            color: #0f172a;
+        }
+
+        .c3-sticker-purple {
+            background: var(--c3-purple);
+            color: #ffffff;
+        }
+
+        .c3-hero-stickers {
+            display: flex;
+            flex-wrap: nowrap;
+            align-items: center;
+            gap: clamp(4px, 0.6vw, 8px);
+            width: 100%;
+            max-width: 100%;
+        }
+
+        .c3-hero-stickers .c3-sticker {
+            flex: 0 0 auto;
+            white-space: nowrap;
+            gap: clamp(3px, 0.45vw, 6px);
+            padding: clamp(4px, 0.55vw, 7px) clamp(7px, 0.85vw, 13px);
+            font-size: clamp(0.58rem, 0.76vw, 0.78rem);
+            line-height: 1.2;
+        }
+
+        .c3-hero-stickers .c3-sticker .bi {
+            flex-shrink: 0;
+        }
+
+        @media (min-width: 992px) and (max-width: 1199.98px) {
+            .c3-hero-stickers .c3-sticker {
+                padding: 4px 8px;
+                font-size: 0.62rem;
+                gap: 4px;
+            }
+        }
+
+        @media (max-width: 991.98px) {
+            .c3-hero-stickers .c3-sticker {
+                padding: clamp(4px, 1vw, 7px) clamp(6px, 1.7vw, 13px);
+                font-size: clamp(0.52rem, 2.05vw, 0.78rem);
+            }
+        }
+
+        .c3-notices-header {
+            min-width: 0;
+        }
+
+        .c3-notices-title-wrap {
+            min-width: 0;
+            flex: 1 1 auto;
+        }
+
+        .c3-notices-title-wrap h2 {
+            font-size: clamp(1.15rem, 3.8vw, 2.2rem);
+            line-height: 1.2;
+        }
+
+        .c3-notices-viewall {
+            white-space: nowrap !important;
+            flex-shrink: 0 !important;
+            font-size: clamp(0.72rem, 2.4vw, 0.92rem) !important;
+            padding: clamp(6px, 1.4vw, 8px) clamp(10px, 2.4vw, 18px) !important;
+        }
+
+        /* ---------------- Hero Right-Side Responsive Carousel ---------------- */
+        .c3-hero {
+            padding: clamp(16px, 1.8vw, 28px) 0 clamp(20px, 2.2vw, 34px);
+            overflow-x: hidden;
+            overflow-x: clip;
+        }
+
+        @media (min-width: 1200px) {
+            .c3-hero .container {
+                max-width: min(95vw, 1520px);
+            }
+        }
+
+        @media (min-width: 1680px) {
+            .c3-hero .container {
+                max-width: min(94vw, 1780px);
+            }
+        }
+
+        .c3-hero-title {
+            font-size: clamp(1.42rem, 3vw, 3.25rem);
+            font-weight: 700;
+            line-height: 1.18;
+            letter-spacing: -0.01em;
+            color: #ffffff !important;
+            text-shadow: 0 2px 14px rgba(0, 0, 0, 0.25);
+            margin-bottom: clamp(10px, 1.8vw, 16px);
+        }
+
+        .c3-cta-primary,
+        .c3-cta-secondary {
+            display: inline-flex;
+            align-items: center;
+            gap: clamp(5px, 1.4vw, 8px);
+            padding: clamp(8px, 1.9vw, 11px) clamp(14px, 3vw, 24px);
+            border-radius: 50px;
+            font-size: clamp(0.76rem, 2.4vw, 0.94rem);
+            font-weight: 700;
+            letter-spacing: 0.01em;
+            text-decoration: none !important;
+            box-shadow: 0 8px 22px rgba(0, 0, 0, 0.22);
+            transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+        }
+
+        .c3-cta-primary {
+            background: linear-gradient(135deg, #E76F51 0%, #F4845F 100%);
+            color: #ffffff !important;
+            border: 1.5px solid rgba(255, 255, 255, 0.25);
+            box-shadow: 0 8px 24px rgba(231, 111, 81, 0.42);
+        }
+
+        .c3-cta-primary:hover,
+        .c3-cta-primary:focus-visible {
+            background: linear-gradient(135deg, #D95E40 0%, #E76F51 100%);
+            transform: translateY(-2px);
+            box-shadow: 0 12px 30px rgba(231, 111, 81, 0.55);
+            color: #ffffff !important;
+        }
+
+        .c3-cta-secondary {
+            background: rgba(255, 255, 255, 0.14);
+            color: #ffffff !important;
+            border: 1.5px solid rgba(255, 255, 255, 0.42);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+        }
+
+        .c3-cta-secondary:hover,
+        .c3-cta-secondary:focus-visible {
+            background: var(--c3-yellow);
+            border-color: var(--c3-yellow);
+            color: #0f172a !important;
+            transform: translateY(-2px);
+            box-shadow: 0 12px 28px rgba(255, 209, 102, 0.35);
+        }
+
+        .cps-hero-carousel {
+            position: relative;
+            width: 100%;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 24px 55px rgba(0, 0, 0, 0.38);
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            background: #0f172a;
+        }
+
+        .cps-hero-carousel .carousel-inner {
+            touch-action: pan-y;
+        }
+
+        .cps-hero-carousel .carousel-item {
+            transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .cps-hero-slide {
+            position: relative;
+            width: 100%;
+            height: clamp(300px, 51vh, 540px);
+            overflow: hidden;
+            background: #0f172a;
+        }
+
+        .cps-hero-slide img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            display: block;
+            transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .cps-hero-carousel .carousel-item.active .cps-hero-slide img {
+            transform: scale(1.015);
+        }
+
+        .cps-hero-slide-scrim {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(15, 23, 42, 0.05) 0%, rgba(15, 23, 42, 0.05) 62%, rgba(15, 23, 42, 0.55) 100%);
+            pointer-events: none;
+        }
+
+        /* Clean Chevron Arrows matching Reference 2 */
+        .cps-hero-nav {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 5;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            border: 1px solid rgba(255, 255, 255, 0.35);
+            background: rgba(29, 53, 87, 0.56);
+            backdrop-filter: blur(6px);
+            -webkit-backdrop-filter: blur(6px);
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            cursor: pointer;
+            transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+        }
+
+        .cps-hero-nav:hover,
+        .cps-hero-nav:focus-visible {
+            background: #E76F51;
+            border-color: #E76F51;
+            color: #ffffff;
+            transform: translateY(-50%) scale(1.08);
+            outline: 2px solid #ffd166;
+            outline-offset: 2px;
+        }
+
+        .cps-hero-prev {
+            left: 14px;
+        }
+
+        .cps-hero-next {
+            right: 14px;
+        }
+
+        /* Horizontal Dash Pagination Indicators matching Reference 2 */
+        .cps-hero-indicators {
+            position: absolute;
+            bottom: 16px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 5;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .cps-hero-indicators button {
+            width: 26px;
+            height: 3.5px;
+            padding: 0;
+            border: none;
+            border-radius: 2px;
+            background: rgba(255, 255, 255, 0.45);
+            cursor: pointer;
+            transition: background-color 0.3s ease, width 0.3s ease;
+        }
+
+        .cps-hero-indicators button.active {
+            width: 32px;
+            background: #ffffff;
+        }
+
+        .cps-hero-indicators button:focus-visible {
+            outline: 2px solid #ffd166;
+            outline-offset: 3px;
+        }
+
+        /* Tablet (768px - 991.98px) */
+        @media (max-width: 991.98px) {
+            .cps-hero-slide {
+                height: auto;
+                aspect-ratio: 16 / 9;
+            }
+        }
+
+        /* Mobile (< 768px) */
+        @media (max-width: 767.98px) {
+            .cps-hero-carousel {
+                border-radius: 14px;
+            }
+
+            .cps-hero-slide {
+                height: auto;
+                aspect-ratio: 16 / 10;
+            }
+
+            .cps-hero-nav {
+                width: 36px;
+                height: 36px;
+                font-size: 1.2rem;
+            }
+
+            .cps-hero-prev {
+                left: 8px;
+            }
+
+            .cps-hero-next {
+                right: 8px;
+            }
+
+            .cps-hero-indicators {
+                bottom: 12px;
+                gap: 6px;
+            }
+
+            .cps-hero-indicators button {
+                width: 20px;
+                height: 3px;
+            }
+
+            .cps-hero-indicators button.active {
+                width: 26px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .cps-hero-carousel .carousel-item,
+            .cps-hero-slide img,
+            .cps-hero-nav,
+            .cps-hero-indicators button {
+                transition: none !important;
+            }
+        }
+
+        /* Circular Hero Image Showcase */
+        .c3-circle-frame {
+            width: 390px;
+            height: 390px;
+            border-radius: 50%;
+            border: 8px solid rgba(255, 255, 255, 0.2);
+            overflow: hidden;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.4);
+            margin: auto;
+            position: relative;
+        }
+
+            .c3-circle-frame img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                transition: transform 0.6s ease;
+            }
+
+            .c3-circle-frame:hover img {
+                transform: scale(1.08);
+            }
+
+        .c3-float-tag {
+            position: absolute;
+            z-index: 10;
+            padding: 10px 18px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 0.85rem;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            animation: c3Float 4s ease-in-out infinite;
+        }
+
+        @keyframes c3Float {
+            0%, 100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        .c3-tag-top {
+            top: 15px;
+            left: -10px;
+        }
+
+        .c3-tag-bottom {
+            bottom: 20px;
+            right: -15px;
+            animation-delay: 2s;
+        }
+
+        /* ---------------- Day in the Life Step Cards ---------------- */
+        .c3-step-card {
+            background: #ffffff;
+            border-radius: 20px;
+            padding: 28px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            border: 1px solid #e2e8f0;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            height: 100%;
+        }
+
+            .c3-step-card:hover {
+                transform: translateY(-8px);
+                box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            }
+
+        .c3-time-badge {
+            font-weight: 800;
+            font-size: 0.85rem;
+            padding: 4px 12px;
+            border-radius: 30px;
+            display: inline-block;
+            margin-bottom: 14px;
+        }
+
+        /* ---------------- Testimonial Wall ---------------- */
+        .c3-love-bubble {
+            background: #ffffff;
+            border-radius: 24px;
+            padding: 32px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+            border: 1px solid #f1f5f9;
+            height: 100%;
+            transition: transform 0.3s ease;
+        }
+
+            .c3-love-bubble:hover {
+                transform: translateY(-6px);
+                box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            }
+
+        /* ---------------- Parent Feedback Horizontal Carousel ---------------- */
+        .c3-testimonial-shell {
+            display: flex;
+            align-items: center;
+            gap: clamp(8px, 1.5vw, 18px);
+            position: relative;
+            max-width: 100%;
+        }
+
+        .c3-testimonial-viewport {
+            flex: 1 1 auto;
+            min-width: 0;
+            overflow: hidden;
+            padding: 12px 4px 18px;
+        }
+
+        .c3-testimonial-track {
+            --t-cols: 3;
+            --t-gap: 20px;
+            display: flex;
+            align-items: stretch;
+            gap: var(--t-gap);
+            transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+            will-change: transform;
+            touch-action: pan-y;
+        }
+
+        .c3-testimonial-slide {
+            flex: 0 0 calc((100% - (var(--t-cols) - 1) * var(--t-gap)) / var(--t-cols));
+            min-width: 0;
+            display: flex;
+        }
+
+        .c3-testimonial-slide .c3-love-bubble {
+            width: 100%;
+            padding: clamp(20px, 2.4vw, 30px);
+        }
+
+        .c3-testimonial-nav {
+            flex: 0 0 auto;
+            width: clamp(34px, 4vw, 44px);
+            height: clamp(34px, 4vw, 44px);
+            border-radius: 50%;
+            border: 1px solid #e2e8f0;
+            background: #ffffff;
+            color: #0f172a;
+            box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: clamp(0.95rem, 1.4vw, 1.15rem);
+            cursor: pointer;
+            transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+        }
+
+        .c3-testimonial-nav:hover,
+        .c3-testimonial-nav:focus-visible {
+            background: #E76F51;
+            border-color: #E76F51;
+            color: #ffffff;
+            transform: scale(1.06);
+            outline: 2px solid #ffd166;
+            outline-offset: 2px;
+        }
+
+        .c3-testimonial-dots {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+            margin-top: 8px;
+        }
+
+        .c3-testimonial-dots button {
+            width: 9px;
+            height: 9px;
+            padding: 0;
+            border: none;
+            border-radius: 50px;
+            background: #cbd5e1;
+            cursor: pointer;
+            transition: width 0.3s ease, background-color 0.3s ease;
+        }
+
+        .c3-testimonial-dots button.active {
+            width: 26px;
+            background: #E76F51;
+        }
+
+        @media (max-width: 991.98px) {
+            .c3-testimonial-track {
+                --t-cols: 3;
+                --t-gap: 14px;
+            }
+        }
+
+        @media (max-width: 767.98px) {
+            .c3-testimonial-track {
+                --t-cols: 1;
+                --t-gap: 12px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .c3-testimonial-track,
+            .c3-testimonial-nav,
+            .c3-testimonial-dots button {
+                transition: none !important;
+            }
+        }
+        /* ---------------- Pinboard Circulars ---------------- */
+        .c3-pin-card {
+            background: #ffffff;
+            border-radius: 18px;
+            padding: 24px;
+            border: 1px solid #e2e8f0;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+            height: 100%;
+        }
+
+            .c3-pin-card:hover {
+                transform: translateY(-6px);
+                box-shadow: 0 18px 35px rgba(0, 0, 0, 0.1);
+            }
+        /* ---------------- Bottom Admissions Ribbon Single-Line CTAs ---------------- */
+        .c3-bottom-cta-row {
+            display: flex;
+            flex-wrap: nowrap;
+            justify-content: center;
+            align-items: center;
+            gap: clamp(6px, 1.8vw, 16px);
+            max-width: 100%;
+        }
+
+        .c3-bottom-cta-pill {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: clamp(4px, 1vw, 8px);
+            padding: clamp(8px, 1.8vw, 12px) clamp(10px, 2.5vw, 24px);
+            border-radius: 50px;
+            font-size: clamp(0.68rem, 2.4vw, 0.95rem);
+            font-weight: 700;
+            white-space: nowrap;
+            text-decoration: none !important;
+            box-shadow: 0 8px 22px rgba(0, 0, 0, 0.22);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+            flex-shrink: 1;
+            min-width: 0;
+        }
+
+        .c3-bottom-cta-pill:hover,
+        .c3-bottom-cta-pill:focus-visible {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.32);
+        }
+
+        /* ---------------- Popup Notice Modal Single-Line Footer ---------------- */
+        .cps-modal-footer-row {
+            display: flex;
+            flex-wrap: nowrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: clamp(6px, 1.5vw, 12px);
+            padding-top: clamp(10px, 2vw, 14px);
+            border-top: 1px solid #e2e8f0;
+            width: 100%;
+            min-width: 0;
+        }
+
+        .cps-modal-bulletin {
+            display: inline-flex;
+            align-items: center;
+            gap: clamp(4px, 0.8vw, 6px);
+            font-size: clamp(0.56rem, 2.3vw, 0.82rem);
+            font-weight: 600;
+            padding: clamp(4px, 1vw, 7px) clamp(7px, 1.6vw, 14px);
+            border-radius: 50px;
+            background: #f8fafc;
+            color: #475569;
+            border: 1px solid #e2e8f0;
+            white-space: nowrap;
+            flex: 0 1 auto;
+            min-width: 0;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .cps-modal-bulletin .bi {
+            font-size: clamp(0.62rem, 2.3vw, 0.85rem);
+            flex-shrink: 0;
+        }
+
+        .cps-modal-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: clamp(4px, 0.9vw, 7px);
+            font-size: clamp(0.62rem, 2.45vw, 0.9rem);
+            font-weight: 700;
+            padding: clamp(5px, 1.2vw, 8px) clamp(9px, 2vw, 16px);
+            border-radius: 50px;
+            background: linear-gradient(135deg, #E76F51 0%, #F4845F 100%);
+            color: #ffffff !important;
+            text-decoration: none !important;
+            white-space: nowrap;
+            flex-shrink: 0;
+            box-shadow: 0 6px 16px rgba(231, 111, 81, 0.35);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .cps-modal-cta:hover,
+        .cps-modal-cta:focus-visible {
+            transform: translateY(-1px);
+            box-shadow: 0 8px 20px rgba(231, 111, 81, 0.48);
+            color: #ffffff !important;
+        }
+
+        .cps-modal-cta .bi {
+            font-size: clamp(0.68rem, 2.5vw, 0.95rem);
+            flex-shrink: 0;
+        }
+
+        /* ---------------- Popup Notice Modal Header (Theme 6) ---------------- */
+        .cps-modal-header {
+            background: linear-gradient(135deg, var(--theme-heading) 0%, var(--theme-subheading-bg) 100%);
+            border-bottom: 3px solid var(--theme-accent);
+            padding: clamp(10px, 2vw, 16px) clamp(14px, 2.5vw, 22px);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .cps-modal-title {
+            color: var(--theme-subheading-text);
+            font-size: clamp(0.95rem, 2.5vw, 1.28rem);
+            font-weight: 700;
+            line-height: 1.25;
+            margin: 0;
+            display: flex;
+            align-items: center;
+            gap: clamp(6px, 1.4vw, 10px);
+            min-width: 0;
+        }
+
+        .cps-modal-title .bi-megaphone-fill {
+            color: var(--theme-accent);
+            font-size: clamp(1rem, 2.6vw, 1.35rem);
+            flex-shrink: 0;
+        }
+
+        .cps-modal-header .btn-close {
+            flex-shrink: 0;
+        }

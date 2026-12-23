@@ -62,4 +62,29 @@ document.addEventListener('DOMContentLoaded', function () {
             window.scrollTo({ top: 0, behavior: 'smooth' });
         });
     }
+
+    // 4. Mobile & Tablet Offcanvas Navigation Drawer Helpers
+    const offcanvasEl = document.getElementById('cpsNavbar');
+    if (offcanvasEl && window.bootstrap && bootstrap.Offcanvas) {
+        const navActionLinks = offcanvasEl.querySelectorAll('.nav-link:not(.dropdown-toggle), .dropdown-item');
+        navActionLinks.forEach(function (link) {
+            link.addEventListener('click', function () {
+                if (window.innerWidth < 992) {
+                    const instance = bootstrap.Offcanvas.getInstance(offcanvasEl);
+                    if (instance) {
+                        instance.hide();
+                    }
+                }
+            });
+        });
+
+        window.addEventListener('resize', function () {
+            if (window.innerWidth >= 992) {
+                const instance = bootstrap.Offcanvas.getInstance(offcanvasEl);
+                if (instance) {
+                    instance.hide();
+                }
+            }
+        });
+    }
 });

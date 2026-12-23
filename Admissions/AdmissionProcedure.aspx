@@ -41,7 +41,7 @@
                     <div class="bg-white text-dark rounded-4 p-4 shadow text-center">
                         <i class="bi bi-calendar2-check-fill text-primary display-4 mb-2"></i>
                         <h5 class="fw-bold text-primary mb-1">Admissions Helpline</h5>
-                        <p class="text-muted small mb-3">Monday to Saturday: 9:00 AM – 4:30 PM</p>
+                        <p class="text-muted small mb-3">Monday to Saturday: 9:00 AM - 4:30 PM</p>
                         <h4 class="fw-bold text-dark mb-1">0836-2955578</h4>
                         <p class="small text-muted mb-0">chetanschool2016@gmail.com</p>
                     </div>
