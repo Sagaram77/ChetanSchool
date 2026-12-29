@@ -1,7 +1,7 @@
 ﻿<%@ Page Title="Home - Chetan Public School | CBSE Affiliated | Moulding Minds to Excel" Language="C#" MasterPageFile="~/MasterPages/Site.Master" AutoEventWireup="true" CodeBehind="Default.aspx.cs" Inherits="Chetancbsewebsite.Default" %>
 
 <asp:Content ID="Content1" ContentPlaceHolderID="HeadContent" runat="server">
-    <link href="~/Assets/css/home.min.css?v=20261223" rel="stylesheet" />
+    <link href='<%= ResolveUrl("~/Assets/css/home.min.css?v=20261223") %>' rel="stylesheet" />
 </asp:Content>
 
 <asp:Content ID="Content2" ContentPlaceHolderID="MainContent" runat="server">

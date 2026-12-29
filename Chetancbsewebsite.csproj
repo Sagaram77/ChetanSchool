@@ -67,6 +67,9 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
+    <Content Include="Assets\css\bootstrap-icons.min.css" />
+    <Content Include="Assets\css\bootstrap.min.css" />
+    <Content Include="Assets\js\bootstrap.bundle.min.js" />
     <Content Include="Uploads\Disclosures\placeholder.txt" />
     <Content Include="Uploads\Gallery\placeholder.txt" />
     <Content Include="Uploads\News\placeholder.txt" />
@@ -79,6 +82,10 @@
     <Content Include="Uploads\TC\placeholder.txt" />
     <Content Include="Web.config" />
     <Content Include="Assets\css\style.css" />
+    <Content Include="Assets\css\bootstrap.min.css" />
+    <Content Include="Assets\css\bootstrap-icons.min.css" />
+    <Content Include="Assets\css\fonts\bootstrap-icons.woff2" />
+    <Content Include="Assets\css\fonts\bootstrap-icons.woff" />
     <Content Include="Assets\css\style.min.css" />
     <Content Include="Assets\fonts\square721-bt-roman.ttf" />
     <Content Include="Assets\css\modern-concepts.css" />
@@ -88,6 +95,7 @@
     <Content Include="Assets\images\logo.png" />
     <Content Include="Assets\images\logo.jpg" />
     <Content Include="Assets\js\main.js" />
+    <Content Include="Assets\js\bootstrap.bundle.min.js" />
     <Content Include="Assets\js\main.min.js" />
     <Content Include="Assets\js\home.js" />
     <Content Include="Assets\js\home.min.js" />
